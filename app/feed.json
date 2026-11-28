@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-11-28T18:24:33+00:00",
+ "generated": "2026-11-28T19:27:51+00:00",
  "items": [
   {
    "id": "fr-2026-24231",
@@ -9404,8 +9404,8 @@
     "strategic-supply-chains"
    ],
    "primary": "geo",
-   "summary": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America's electric grid.",
-   "body": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America's electric grid.\n\nUS Department of Energy published this on Oct 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
+   "summary": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America&#039;s electric grid.",
+   "body": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America&#039;s electric grid.\n\nUS Department of Energy published this on Oct 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
    "stat": null,
    "keyPoints": [
     "Official publication from US Department of Energy",
@@ -9431,7 +9431,7 @@
    "deadlines": [],
    "titleMarkup": "Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain…",
    "soWhat": {
-    "changed": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America's electric grid.",
+    "changed": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America&#039;s electric grid.",
     "who": "Exporters, importers and investors exposed to trade and security policy",
     "watch": "Follow-on measures or implementation details from US Department of Energy"
    },
@@ -18980,7 +18980,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-11-28T18:24:25+00:00",
+  "asOf": "2026-11-28T19:27:48+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19246,7 +19246,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-11-28T18:24:33+00:00",
+  "asOf": "2026-11-28T19:27:51+00:00",
   "counts": {
    "arctic": 18,
    "ai": 27,
