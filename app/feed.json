@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-11-29T18:20:54+00:00",
+ "generated": "2026-11-29T19:27:50+00:00",
  "items": [
   {
    "id": "fr-2026-24231",
@@ -3161,95 +3161,90 @@
    }
   },
   {
-   "id": "ecpress-ip-26-2499",
+   "id": "doe-energy-secretary-acts-protect-mid-atlantic-grid-0",
    "published": "2026-11-18T15:00:00Z",
-   "kicker": "Geoeconomics · European Commission",
-   "title": "Commission sets up new EU Sanctions Office and appoints new EU Sanctions Envoy",
+   "kicker": "Geoeconomics · US Department of Energy",
+   "title": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
    "topics": [
     "geo",
-    "trade-sanctions"
+    "energy-power"
    ],
    "primary": "geo",
-   "summary": "European Commission Press release Brussels, 18 Nov 2026 Today, the Commission has created the EU Sanctions Office to bring together the Commission's expertise on the entire sanctions lifecycle, from policy design to implementation, enforcement…",
-   "body": "European Commission Press release Brussels, 18 Nov 2026 Today, the Commission has created the EU Sanctions Office to bring together the Commission's expertise on the entire sanctions lifecycle, from policy design to implementation, enforcement, and anti-circumvention, including outreach to and engagement with third countries.\n\nEuropean Commission published this on Nov 18, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from European Commission. Read the source for the measure, who it applies to and when it takes effect.",
+   "summary": "Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.",
+   "body": "Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.\n\nUS Department of Energy published this on Nov 18, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
    "stat": null,
    "keyPoints": [
-    "Official publication from European Commission",
+    "Official publication from US Department of Energy",
     "Published Nov 18, 2026"
    ],
    "sources": [
     {
-     "publisher": "European Commission",
+     "publisher": "US Department of Energy",
      "date": "2026-11-18",
-     "title": "Commission sets up new EU Sanctions Office and appoints new EU Sanctions Envoy",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2499",
-     "kind": "official"
-    },
-    {
-     "publisher": "European Commission",
-     "date": "2026-11-18",
-     "title": "Daily News 18 / 11 / 2026",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2497",
-     "note": "Official document (merged duplicate ecpress-mex-26-2497)",
+     "title": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
+     "url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
      "kind": "official"
     }
    ],
    "image": null,
    "readMinutes": 1,
-   "origin": "European Commission",
+   "origin": "US Department of Energy",
    "primarySource": {
-    "name": "European Commission",
-    "kind": "European Commission press release",
-    "terms": "© European Union (reuse under Decision 2011/833/EU), attributed with link"
+    "name": "US Department of Energy",
+    "kind": "Department of Energy news release",
+    "terms": "Public domain (US government work)"
    },
    "deadlines": [],
-   "titleMarkup": "Commission sets up new EU Sanctions Office and appoints new EU Sanctions Envoy",
+   "titleMarkup": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
    "soWhat": {
-    "changed": "European Commission Press release Brussels, 18 Nov 2026 Today, the Commission has created the EU Sanctions Office to bring together the Commission's expertise…",
+    "changed": "Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.",
     "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from European Commission"
+    "watch": "Follow-on measures or implementation details from US Department of Energy"
    },
    "photo": {
-    "src": "img/photos/geo-eu.webp",
-    "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
-    "key": "geo-eu"
+    "src": "img/photos/grid-power.webp",
+    "credit": "Photo: Foto3821, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
+    "key": "grid-power"
    },
    "signal": {
-    "so_what": "Firms exposed to Russia, Belarus, Iran and North Korea sanctions should expect faster EU compliance guidance and tougher pressure on circumvention through third countries, trade routes and financial channels.",
-    "n_sources": 2,
-    "signal_title": "EU creates a Sanctions Office and names Lars Danielsson as sanctions envoy",
-    "crux": "The Commission created an EU Sanctions Office in its Secretariat-General covering the full sanctions lifecycle, from design to enforcement and anti-circumvention, and appointed Swedish diplomat Lars Danielsson as Sanctions Envoy from Feb 6, 2027; the changes take effect Jan 16, 2027.",
+    "so_what": "Exporters, importers and investors exposed to trade and security policy are most exposed.",
+    "n_sources": 1,
+    "signal_title": "US DOE issues emergency order to shore up Mid-Atlantic grid",
+    "crux": "Energy Secretary Wright used emergency powers to stabilize the Mid-Atlantic grid and cut shortfall risk across 13 states and DC.",
     "importance": "Medium",
-    "impact_score": 56,
-    "time_horizon": "Medium term",
+    "impact_score": 52,
+    "time_horizon": "Near term",
     "affected_sectors": [
-     "Compliance",
-     "Trade",
-     "Finance",
-     "Shipping"
+     "Utilities",
+     "Power generation",
+     "Energy security"
     ],
     "affected_regions": [
-     "European Union",
-     "Russia",
-     "Global"
+     "United States",
+     "North America"
     ],
     "risk_level": "Medium",
-    "opportunity_level": "Low",
+    "opportunity_level": "Medium",
     "related_signals": [
-     "fr-2026-23785",
-     "ecpress-statement-26-2563",
-     "gc-minister-anand-announces-reimposition-of-sanctions-against-i"
+     "6ac8edbd6722b5b4db1fbb06",
+     "doe-energy-department-announces-5-billion-loan-boost-nuclear-pow",
+     "gg-364174"
     ],
-    "watch_next": "Office setup on Jan 16, 2027 and the first anti-circumvention outreach missions under the new envoy",
-    "confidence_score": 79,
-    "source_name": "European Commission",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2499",
+    "watch_next": "Order duration, which plants or resources it covers, and any grid operator or state response.",
+    "confidence_score": 67,
+    "source_name": "US Department of Energy",
+    "source_url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
     "published_date": "2026-11-18",
-    "key_number": null,
+    "key_number": {
+     "value": "13",
+     "unit": "states",
+     "label": "",
+     "kind": "count"
+    },
     "primary_source": {
-     "name": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2499",
+     "name": "US Department of Energy",
+     "url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -3340,90 +3335,95 @@
    }
   },
   {
-   "id": "doe-energy-secretary-acts-protect-mid-atlantic-grid-0",
+   "id": "ecpress-ip-26-2499",
    "published": "2026-11-18T15:00:00Z",
-   "kicker": "Geoeconomics · US Department of Energy",
-   "title": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
+   "kicker": "Geoeconomics · European Commission",
+   "title": "Commission sets up new EU Sanctions Office and appoints new EU Sanctions Envoy",
    "topics": [
     "geo",
-    "energy-power"
+    "trade-sanctions"
    ],
    "primary": "geo",
-   "summary": "Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.",
-   "body": "Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.\n\nUS Department of Energy published this on Nov 18, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
+   "summary": "European Commission Press release Brussels, 18 Nov 2026 Today, the Commission has created the EU Sanctions Office to bring together the Commission's expertise on the entire sanctions lifecycle, from policy design to implementation, enforcement…",
+   "body": "European Commission Press release Brussels, 18 Nov 2026 Today, the Commission has created the EU Sanctions Office to bring together the Commission's expertise on the entire sanctions lifecycle, from policy design to implementation, enforcement, and anti-circumvention, including outreach to and engagement with third countries.\n\nEuropean Commission published this on Nov 18, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from European Commission. Read the source for the measure, who it applies to and when it takes effect.",
    "stat": null,
    "keyPoints": [
-    "Official publication from US Department of Energy",
+    "Official publication from European Commission",
     "Published Nov 18, 2026"
    ],
    "sources": [
     {
-     "publisher": "US Department of Energy",
+     "publisher": "European Commission",
      "date": "2026-11-18",
-     "title": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
-     "url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
+     "title": "Commission sets up new EU Sanctions Office and appoints new EU Sanctions Envoy",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2499",
+     "kind": "official"
+    },
+    {
+     "publisher": "European Commission",
+     "date": "2026-11-18",
+     "title": "Daily News 18 / 11 / 2026",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2497",
+     "note": "Official document (merged duplicate ecpress-mex-26-2497)",
      "kind": "official"
     }
    ],
    "image": null,
    "readMinutes": 1,
-   "origin": "US Department of Energy",
+   "origin": "European Commission",
    "primarySource": {
-    "name": "US Department of Energy",
-    "kind": "Department of Energy news release",
-    "terms": "Public domain (US government work)"
+    "name": "European Commission",
+    "kind": "European Commission press release",
+    "terms": "© European Union (reuse under Decision 2011/833/EU), attributed with link"
    },
    "deadlines": [],
-   "titleMarkup": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
+   "titleMarkup": "Commission sets up new EU Sanctions Office and appoints new EU Sanctions Envoy",
    "soWhat": {
-    "changed": "Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.",
+    "changed": "European Commission Press release Brussels, 18 Nov 2026 Today, the Commission has created the EU Sanctions Office to bring together the Commission's expertise…",
     "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from US Department of Energy"
+    "watch": "Follow-on measures or implementation details from European Commission"
    },
    "photo": {
-    "src": "img/photos/grid-power.webp",
-    "credit": "Photo: Foto3821, CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
-    "key": "grid-power"
+    "src": "img/photos/geo-eu.webp",
+    "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "key": "geo-eu"
    },
    "signal": {
-    "so_what": "Exporters, importers and investors exposed to trade and security policy are most exposed.",
-    "n_sources": 1,
-    "signal_title": "US DOE issues emergency order to shore up Mid-Atlantic grid",
-    "crux": "Energy Secretary Wright used emergency powers to stabilize the Mid-Atlantic grid and cut shortfall risk across 13 states and DC.",
+    "so_what": "Firms exposed to Russia, Belarus, Iran and North Korea sanctions should expect faster EU compliance guidance and tougher pressure on circumvention through third countries, trade routes and financial channels.",
+    "n_sources": 2,
+    "signal_title": "EU creates a Sanctions Office and names Lars Danielsson as sanctions envoy",
+    "crux": "The Commission created an EU Sanctions Office in its Secretariat-General covering the full sanctions lifecycle, from design to enforcement and anti-circumvention, and appointed Swedish diplomat Lars Danielsson as Sanctions Envoy from Feb 6, 2027; the changes take effect Jan 16, 2027.",
     "importance": "Medium",
-    "impact_score": 52,
-    "time_horizon": "Near term",
+    "impact_score": 56,
+    "time_horizon": "Medium term",
     "affected_sectors": [
-     "Utilities",
-     "Power generation",
-     "Energy security"
+     "Compliance",
+     "Trade",
+     "Finance",
+     "Shipping"
     ],
     "affected_regions": [
-     "United States",
-     "North America"
+     "European Union",
+     "Russia",
+     "Global"
     ],
     "risk_level": "Medium",
-    "opportunity_level": "Medium",
+    "opportunity_level": "Low",
     "related_signals": [
-     "6ac8edbd6722b5b4db1fbb06",
-     "doe-energy-department-announces-5-billion-loan-boost-nuclear-pow",
-     "gg-364174"
+     "fr-2026-23785",
+     "ecpress-statement-26-2563",
+     "gc-minister-anand-announces-reimposition-of-sanctions-against-i"
     ],
-    "watch_next": "Order duration, which plants or resources it covers, and any grid operator or state response.",
-    "confidence_score": 67,
-    "source_name": "US Department of Energy",
-    "source_url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
+    "watch_next": "Office setup on Jan 16, 2027 and the first anti-circumvention outreach missions under the new envoy",
+    "confidence_score": 79,
+    "source_name": "European Commission",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2499",
     "published_date": "2026-11-18",
-    "key_number": {
-     "value": "13",
-     "unit": "states",
-     "label": "",
-     "kind": "count"
-    },
+    "key_number": null,
     "primary_source": {
-     "name": "US Department of Energy",
-     "url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
+     "name": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2499",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -3606,6 +3606,103 @@
    }
   },
   {
+   "id": "doe-energy-department-announces-28-billion-loan-strengthen-grid",
+   "published": "2026-11-17T15:00:00Z",
+   "kicker": "Geoeconomics · US Department of Energy",
+   "title": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
+   "topics": [
+    "geo",
+    "energy-power"
+   ],
+   "primary": "geo",
+   "summary": "The U.S. Department of Energy’s Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United’s Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming",
+   "body": "The U.S. Department of Energy’s Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United’s Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming\n\nUS Department of Energy published this on Nov 17, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from US Department of Energy",
+    "Published Nov 17, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "US Department of Energy",
+     "date": "2026-11-17",
+     "title": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
+     "url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
+     "kind": "official"
+    },
+    {
+     "publisher": "US Department of Energy",
+     "date": "2026-10-28",
+     "title": "Energy Department Closes $5.1 Billion Loan to Lower Electricity Costs and Strengthen Grid Reliability in Iowa and Wisconsin",
+     "url": "https://www.energy.gov/articles/energy-department-closes-51-billion-loan-lower-electricity-costs-and-strengthen-grid",
+     "note": "Official document (merged duplicate doe-energy-department-closes-51-billion-loan-lower-electricity-c)",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "US Department of Energy",
+   "primarySource": {
+    "name": "US Department of Energy",
+    "kind": "Department of Energy news release",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
+   "soWhat": {
+    "changed": "The U.S. Department of Energy’s Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United’s…",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from US Department of Energy"
+   },
+   "photo": {
+    "src": "img/photos/grid-power.webp",
+    "credit": "Photo: Foto3821, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
+    "key": "grid-power"
+   },
+   "signal": {
+    "so_what": "Grid developers and utilities in the Western and SPP markets should treat this as a financing signal for interregional transmission, not a closed loan, until definitive documents are signed.",
+    "n_sources": 2,
+    "signal_title": "DOE offers $2.8 billion loan for Wyoming Intertie grid link",
+    "crux": "DOE's Office of Energy Dominance Financing announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project, which is intended to add about 1.8 GW of transfer capacity between the SPP and WECC regions. Funding still depends on technical, legal, environmental and financial conditions being met.",
+    "importance": "Medium",
+    "impact_score": 54,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Utilities",
+     "Investment",
+     "Energy"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "eia-68445",
+     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene",
+     "govuk-prime-minister-hails-major-investment-in-uk-renewables"
+    ],
+    "watch_next": "Whether Grid United satisfies DOE's conditions and the loan is funded",
+    "confidence_score": 79,
+    "source_name": "US Department of Energy",
+    "source_url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
+    "published_date": "2026-11-17",
+    "key_number": {
+     "value": "$2.8 billion",
+     "unit": "",
+     "label": "for Grid United's Wyoming Intertie project",
+     "kind": "money"
+    },
+    "primary_source": {
+     "name": "US Department of Energy",
+     "url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
    "id": "gc-canada-and-japan-reaffirm-commitment-to-strengthening-batter",
    "published": "2026-11-17T15:00:00Z",
    "kicker": "Geoeconomics · Global Affairs Canada",
@@ -3767,103 +3864,6 @@
     "primary_source": {
      "name": "National Defence",
      "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/minister-mcguinty-announces-new-military-aid-to-ukraine-at-ukraine-defense-contact-group-meeting.html",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "doe-energy-department-announces-28-billion-loan-strengthen-grid",
-   "published": "2026-11-17T15:00:00Z",
-   "kicker": "Geoeconomics · US Department of Energy",
-   "title": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
-   "topics": [
-    "geo",
-    "energy-power"
-   ],
-   "primary": "geo",
-   "summary": "The U.S. Department of Energy’s Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United’s Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming",
-   "body": "The U.S. Department of Energy’s Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United’s Wyoming Intertie project to lower electricity costs and strengthen grid reliability in Wyoming\n\nUS Department of Energy published this on Nov 17, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from US Department of Energy",
-    "Published Nov 17, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "US Department of Energy",
-     "date": "2026-11-17",
-     "title": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
-     "url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
-     "kind": "official"
-    },
-    {
-     "publisher": "US Department of Energy",
-     "date": "2026-10-28",
-     "title": "Energy Department Closes $5.1 Billion Loan to Lower Electricity Costs and Strengthen Grid Reliability in Iowa and Wisconsin",
-     "url": "https://www.energy.gov/articles/energy-department-closes-51-billion-loan-lower-electricity-costs-and-strengthen-grid",
-     "note": "Official document (merged duplicate doe-energy-department-closes-51-billion-loan-lower-electricity-c)",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "US Department of Energy",
-   "primarySource": {
-    "name": "US Department of Energy",
-    "kind": "Department of Energy news release",
-    "terms": "Public domain (US government work)"
-   },
-   "deadlines": [],
-   "titleMarkup": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
-   "soWhat": {
-    "changed": "The U.S. Department of Energy’s Office of Energy Dominance Financing today announced a conditional loan commitment of up to $2.8 billion for Grid United’s…",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from US Department of Energy"
-   },
-   "photo": {
-    "src": "img/photos/grid-power.webp",
-    "credit": "Photo: Foto3821, CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
-    "key": "grid-power"
-   },
-   "signal": {
-    "so_what": "Grid developers and utilities in the Western and SPP markets should treat this as a financing signal for interregional transmission, not a closed loan, until definitive documents are signed.",
-    "n_sources": 2,
-    "signal_title": "DOE offers $2.8 billion loan for Wyoming Intertie grid link",
-    "crux": "DOE's Office of Energy Dominance Financing announced a conditional loan commitment of up to $2.8 billion for Grid United's Wyoming Intertie project, which is intended to add about 1.8 GW of transfer capacity between the SPP and WECC regions. Funding still depends on technical, legal, environmental and financial conditions being met.",
-    "importance": "Medium",
-    "impact_score": 54,
-    "time_horizon": "Medium term",
-    "affected_sectors": [
-     "Utilities",
-     "Investment",
-     "Energy"
-    ],
-    "affected_regions": [
-     "United States"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "eia-68445",
-     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene",
-     "govuk-prime-minister-hails-major-investment-in-uk-renewables"
-    ],
-    "watch_next": "Whether Grid United satisfies DOE's conditions and the loan is funded",
-    "confidence_score": 79,
-    "source_name": "US Department of Energy",
-    "source_url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
-    "published_date": "2026-11-17",
-    "key_number": {
-     "value": "$2.8 billion",
-     "unit": "",
-     "label": "for Grid United's Wyoming Intertie project",
-     "kind": "money"
-    },
-    "primary_source": {
-     "name": "US Department of Energy",
-     "url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -5086,6 +5086,95 @@
    }
   },
   {
+   "id": "eia-68445",
+   "published": "2026-11-13T15:00:00Z",
+   "kicker": "Geoeconomics · US Energy Information Administration",
+   "title": "Hydropower generation in the Southwest fell to record lows this summer",
+   "topics": [
+    "geo",
+    "energy-power"
+   ],
+   "primary": "geo",
+   "summary": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico…",
+   "body": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to the latest data from our Form EIA-923 survey\n\nUS Energy Information Administration published this on Nov 13, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Energy Information Administration. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from US Energy Information Administration",
+    "Published Nov 13, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "US Energy Information Administration",
+     "date": "2026-11-13",
+     "title": "Hydropower generation in the Southwest fell to record lows this summer",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "US Energy Information Administration",
+   "primarySource": {
+    "name": "US Energy Information Administration",
+    "kind": "EIA Today in Energy",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Hydropower generation in the Southwest fell to record lows this summer",
+   "soWhat": {
+    "changed": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply…",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from US Energy Information Administration"
+   },
+   "photo": {
+    "src": "img/photos/grid-power.webp",
+    "credit": "Photo: Foto3821, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
+    "key": "grid-power"
+   },
+   "signal": {
+    "so_what": "Utilities and large power users in Arizona, New Mexico and neighbouring states should plan for tighter hydro supply and possible shifts to other generation through 2027.",
+    "n_sources": 1,
+    "signal_title": "Southwest hydropower hits record lows after Colorado River drought",
+    "crux": "EIA reported that hydropower generation in the Southwestern electricity supply region from April through August 2026 was 19% lower than the same period a year earlier and 28% below the 10-year average, after prolonged drought in the Colorado River Basin. Lake Powell ended September less than 1% above the Glen Canyon Dam minimum power pool, and EIA's November Short-Term Energy Outlook expects 2026 Southwest hydropower at 6.13 billion kWh, 9% below last year. The Interior Department also decided to cut collective water use in California, Arizona and Nevada by 1.25 million acre-feet a year for the next two years.",
+    "importance": "Medium",
+    "impact_score": 46,
+    "time_horizon": "Near term",
+    "affected_sectors": [
+     "Utilities",
+     "Energy",
+     "Water"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "doe-energy-department-announces-28-billion-loan-strengthen-grid",
+     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene",
+     "6ac8edbd6722b5b4db1fbb06"
+    ],
+    "watch_next": "Winter precipitation, Lake Powell elevation versus the 3,490-foot minimum power pool, and EIA's next Short-Term Energy Outlook",
+    "confidence_score": 67,
+    "source_name": "US Energy Information Administration",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
+    "published_date": "2026-11-13",
+    "key_number": {
+     "value": "19%",
+     "unit": "",
+     "label": "lower than the same period a",
+     "kind": "percent"
+    },
+    "primary_source": {
+     "name": "US Energy Information Administration",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
    "id": "nrcan-canada-invests-to-diversify-trade-create-jobs-and-lower-glob",
    "published": "2026-11-13T15:00:00Z",
    "kicker": "Geoeconomics · NRCan",
@@ -5170,95 +5259,6 @@
     "primary_source": {
      "name": "Natural Resources Canada",
      "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/canada-invests-to-diversify-trade-create-jobs-and-lower-global-emissions-by-expanding-low-carbon-lng-exports.html",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "eia-68445",
-   "published": "2026-11-13T15:00:00Z",
-   "kicker": "Geoeconomics · US Energy Information Administration",
-   "title": "Hydropower generation in the Southwest fell to record lows this summer",
-   "topics": [
-    "geo",
-    "energy-power"
-   ],
-   "primary": "geo",
-   "summary": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico…",
-   "body": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to the latest data from our Form EIA-923 survey\n\nUS Energy Information Administration published this on Nov 13, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Energy Information Administration. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from US Energy Information Administration",
-    "Published Nov 13, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "US Energy Information Administration",
-     "date": "2026-11-13",
-     "title": "Hydropower generation in the Southwest fell to record lows this summer",
-     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "US Energy Information Administration",
-   "primarySource": {
-    "name": "US Energy Information Administration",
-    "kind": "EIA Today in Energy",
-    "terms": "Public domain (US government work)"
-   },
-   "deadlines": [],
-   "titleMarkup": "Hydropower generation in the Southwest fell to record lows this summer",
-   "soWhat": {
-    "changed": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply…",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from US Energy Information Administration"
-   },
-   "photo": {
-    "src": "img/photos/grid-power.webp",
-    "credit": "Photo: Foto3821, CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
-    "key": "grid-power"
-   },
-   "signal": {
-    "so_what": "Utilities and large power users in Arizona, New Mexico and neighbouring states should plan for tighter hydro supply and possible shifts to other generation through 2027.",
-    "n_sources": 1,
-    "signal_title": "Southwest hydropower hits record lows after Colorado River drought",
-    "crux": "EIA reported that hydropower generation in the Southwestern electricity supply region from April through August 2026 was 19% lower than the same period a year earlier and 28% below the 10-year average, after prolonged drought in the Colorado River Basin. Lake Powell ended September less than 1% above the Glen Canyon Dam minimum power pool, and EIA's November Short-Term Energy Outlook expects 2026 Southwest hydropower at 6.13 billion kWh, 9% below last year. The Interior Department also decided to cut collective water use in California, Arizona and Nevada by 1.25 million acre-feet a year for the next two years.",
-    "importance": "Medium",
-    "impact_score": 46,
-    "time_horizon": "Near term",
-    "affected_sectors": [
-     "Utilities",
-     "Energy",
-     "Water"
-    ],
-    "affected_regions": [
-     "United States"
-    ],
-    "risk_level": "Medium",
-    "opportunity_level": "Low",
-    "related_signals": [
-     "doe-energy-department-announces-28-billion-loan-strengthen-grid",
-     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene",
-     "6ac8edbd6722b5b4db1fbb06"
-    ],
-    "watch_next": "Winter precipitation, Lake Powell elevation versus the 3,490-foot minimum power pool, and EIA's next Short-Term Energy Outlook",
-    "confidence_score": 67,
-    "source_name": "US Energy Information Administration",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-    "published_date": "2026-11-13",
-    "key_number": {
-     "value": "19%",
-     "unit": "",
-     "label": "lower than the same period a",
-     "kind": "percent"
-    },
-    "primary_source": {
-     "name": "US Energy Information Administration",
-     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -6905,6 +6905,90 @@
    }
   },
   {
+   "id": "cisa-cisa-announces-enhanced-reporting-form-cyber-incidents",
+   "published": "2026-11-09T15:00:00Z",
+   "kicker": "Geoeconomics · Cybersecurity and Infrastructure Security Agency",
+   "title": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
+   "topics": [
+    "geo",
+    "cyber-digital-sovereignty"
+   ],
+   "primary": "geo",
+   "summary": "Cybersecurity and Infrastructure Security Agency published \"CISA Announces Enhanced Reporting Form for Cyber Incidents\" on Nov 9, 2026. The full official text is at the source link.",
+   "body": "Cybersecurity and Infrastructure Security Agency published \"CISA Announces Enhanced Reporting Form for Cyber Incidents\" on Nov 9, 2026. The full official text is at the source link.\n\nCybersecurity and Infrastructure Security Agency published this on Nov 9, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from Cybersecurity and Infrastructure Security Agency. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from Cybersecurity and Infrastructure Security Agency",
+    "Published Nov 9, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "Cybersecurity and Infrastructure Security Agency",
+     "date": "2026-11-09",
+     "title": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
+     "url": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "Cybersecurity and Infrastructure Security Agency",
+   "primarySource": {
+    "name": "Cybersecurity and Infrastructure Security Agency",
+    "kind": "CISA advisory or news release",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
+   "soWhat": {
+    "changed": "Cybersecurity and Infrastructure Security Agency published \"CISA Announces Enhanced Reporting Form for Cyber Incidents\" on Nov 9, 2026.",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from Cybersecurity and Infrastructure Security Agency"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "US critical infrastructure operators and cyber teams should update reporting playbooks to the new questionnaire, as CISA will use the richer data to correlate campaigns and prioritize response.",
+    "n_sources": 1,
+    "signal_title": "CISA tightens cyber incident reporting with a new form",
+    "crux": "On 9 November 2026, CISA launched an updated web-based cyber incident reporting form on its Incident Reporting Portal, with more granular questions on incident type and observed activity mapped to the MITRE ATT&CK framework. Federal civilian agencies and certain TSA- and US Coast Guard-regulated entities must report to CISA; other organizations are encouraged to report voluntarily.",
+    "importance": "Medium",
+    "impact_score": 44,
+    "time_horizon": "Near term",
+    "affected_sectors": [
+     "Cybersecurity",
+     "Government",
+     "Critical infrastructure"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "cisa-cisa-unveils-new-strategy-strengthen-national-cyber-defense",
+     "cisa-cisa-fbi-hhs-usda-and-dot-urge-critical-infrastructure-stren",
+     "fr-2026-23812"
+    ],
+    "watch_next": "CISA's FAQ and any further mandate changes for who must use the new form",
+    "confidence_score": 67,
+    "source_name": "Cybersecurity and Infrastructure Security Agency",
+    "source_url": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
+    "published_date": "2026-11-09",
+    "key_number": null,
+    "primary_source": {
+     "name": "Cybersecurity and Infrastructure Security Agency",
+     "url": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
    "id": "gc-canada-modifies-tariff-relief-measures-to-better-support-wor",
    "published": "2026-11-09T15:00:00Z",
    "kicker": "Geoeconomics · Department of Finance Canada",
@@ -7080,45 +7164,53 @@
    }
   },
   {
-   "id": "cisa-cisa-announces-enhanced-reporting-form-cyber-incidents",
-   "published": "2026-11-09T15:00:00Z",
-   "kicker": "Geoeconomics · Cybersecurity and Infrastructure Security Agency",
-   "title": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
+   "id": "fr-2026-22784",
+   "published": "2026-11-09T12:00:00Z",
+   "kicker": "Geoeconomics · Federal Register",
+   "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
    "topics": [
     "geo",
-    "cyber-digital-sovereignty"
+    "space-satellites"
    ],
    "primary": "geo",
-   "summary": "Cybersecurity and Infrastructure Security Agency published \"CISA Announces Enhanced Reporting Form for Cyber Incidents\" on Nov 9, 2026. The full official text is at the source link.",
-   "body": "Cybersecurity and Infrastructure Security Agency published \"CISA Announces Enhanced Reporting Form for Cyber Incidents\" on Nov 9, 2026. The full official text is at the source link.\n\nCybersecurity and Infrastructure Security Agency published this on Nov 9, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from Cybersecurity and Infrastructure Security Agency. Read the source for the measure, who it applies to and when it takes effect.",
+   "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically…",
+   "body": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to allow a launch and reentry vehicle operator to protect against high consequence events during an uncontrolled atmospheric return by showing that there would be sufficient breakup of the vehicle to ensure protection against a single event expected to produce multiple casualties.\n\nKey dates: Send comments on or before December 9, 2026.\n\nDocument type: Proposed rule. Agency: Transportation, Federal Aviation Administration. Docket: Docket No.: FAA-2026-9942, Notice No. 26-20.\n\nWhy it matters: This is the official text. Check the Federal Register notice for the exact scope, definitions and how to comment.",
    "stat": null,
    "keyPoints": [
-    "Official publication from Cybersecurity and Infrastructure Security Agency",
-    "Published Nov 9, 2026"
+    "Proposed rule from Federal Aviation Administration",
+    "Comments close Dec 9, 2026",
+    "Docket Docket No.: FAA-2026-9942"
    ],
    "sources": [
     {
-     "publisher": "Cybersecurity and Infrastructure Security Agency",
+     "publisher": "Federal Register",
      "date": "2026-11-09",
-     "title": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
-     "url": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
+     "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
+     "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
      "kind": "official"
     }
    ],
    "image": null,
    "readMinutes": 1,
-   "origin": "Cybersecurity and Infrastructure Security Agency",
+   "origin": "Federal Register",
    "primarySource": {
-    "name": "Cybersecurity and Infrastructure Security Agency",
-    "kind": "CISA advisory or news release",
+    "name": "Federal Register",
+    "kind": "Official US government publication",
     "terms": "Public domain (US government work)"
    },
-   "deadlines": [],
-   "titleMarkup": "CISA Announces Enhanced Reporting Form for Cyber Incidents",
+   "deadlines": [
+    {
+     "type": "comment",
+     "label": "Comments close",
+     "date": "2026-12-09",
+     "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return"
+    }
+   ],
+   "titleMarkup": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
    "soWhat": {
-    "changed": "Cybersecurity and Infrastructure Security Agency published \"CISA Announces Enhanced Reporting Form for Cyber Incidents\" on Nov 9, 2026.",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from Cybersecurity and Infrastructure Security Agency"
+    "changed": "Federal Aviation Administration proposed a rule: Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
+    "who": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for…",
+    "watch": "Comments close Dec 9, 2026 on federalregister.gov"
    },
    "photo": {
     "src": "img/photos/geo-capitol.webp",
@@ -7127,38 +7219,37 @@
     "key": "geo-capitol"
    },
    "signal": {
-    "so_what": "US critical infrastructure operators and cyber teams should update reporting playbooks to the new questionnaire, as CISA will use the richer data to correlate campaigns and prioritize response.",
+    "so_what": "Launch providers with upper stages that reenter uncontrolled could face a cheaper licensing case if the rule is finalized.",
     "n_sources": 1,
-    "signal_title": "CISA tightens cyber incident reporting with a new form",
-    "crux": "On 9 November 2026, CISA launched an updated web-based cyber incident reporting form on its Incident Reporting Portal, with more granular questions on incident type and observed activity mapped to the MITRE ATT&CK framework. Federal civilian agencies and certain TSA- and US Coast Guard-regulated entities must report to CISA; other organizations are encouraged to report voluntarily.",
+    "signal_title": "FAA moves to ease reentry safety proofs for launch operators",
+    "crux": "FAA proposed letting launch and reentry operators meet the high-consequence safety test for uncontrolled atmospheric returns by showing the vehicle breaks up enough. Two companion proposals filed the same day clarify flight safety limits.",
     "importance": "Medium",
-    "impact_score": 44,
+    "impact_score": 48,
     "time_horizon": "Near term",
     "affected_sectors": [
-     "Cybersecurity",
-     "Government",
-     "Critical infrastructure"
+     "Space launch",
+     "Aerospace"
     ],
     "affected_regions": [
      "United States"
     ],
     "risk_level": "Low",
-    "opportunity_level": "Low",
+    "opportunity_level": "Medium",
     "related_signals": [
-     "cisa-cisa-unveils-new-strategy-strengthen-national-cyber-defense",
-     "cisa-cisa-fbi-hhs-usda-and-dot-urge-critical-infrastructure-stren",
-     "fr-2026-23812"
+     "fr-2026-22789",
+     "gc-minister-mcguinty-announces-strategic-advancements-for-canad",
+     "ustr-ustr-invites-public-comment-proposed-modifications-section-3"
     ],
-    "watch_next": "CISA's FAQ and any further mandate changes for who must use the new form",
+    "watch_next": "Comments close December 9, 2026 on docket FAA-2026-9942.",
     "confidence_score": 67,
-    "source_name": "Cybersecurity and Infrastructure Security Agency",
-    "source_url": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
+    "source_name": "Federal Register",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
     "published_date": "2026-11-09",
     "key_number": null,
     "primary_source": {
-     "name": "Cybersecurity and Infrastructure Security Agency",
-     "url": "https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents",
-     "kind": "government or agency"
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
+     "kind": "official journal"
     },
     "reported_by": null
    }
@@ -7394,97 +7485,6 @@
    }
   },
   {
-   "id": "fr-2026-22784",
-   "published": "2026-11-09T12:00:00Z",
-   "kicker": "Geoeconomics · Federal Register",
-   "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
-   "topics": [
-    "geo",
-    "space-satellites"
-   ],
-   "primary": "geo",
-   "summary": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically…",
-   "body": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for license applicants. Specifically, FAA proposes to allow a launch and reentry vehicle operator to protect against high consequence events during an uncontrolled atmospheric return by showing that there would be sufficient breakup of the vehicle to ensure protection against a single event expected to produce multiple casualties.\n\nKey dates: Send comments on or before December 9, 2026.\n\nDocument type: Proposed rule. Agency: Transportation, Federal Aviation Administration. Docket: Docket No.: FAA-2026-9942, Notice No. 26-20.\n\nWhy it matters: This is the official text. Check the Federal Register notice for the exact scope, definitions and how to comment.",
-   "stat": null,
-   "keyPoints": [
-    "Proposed rule from Federal Aviation Administration",
-    "Comments close Dec 9, 2026",
-    "Docket Docket No.: FAA-2026-9942"
-   ],
-   "sources": [
-    {
-     "publisher": "Federal Register",
-     "date": "2026-11-09",
-     "title": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
-     "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "Federal Register",
-   "primarySource": {
-    "name": "Federal Register",
-    "kind": "Official US government publication",
-    "terms": "Public domain (US government work)"
-   },
-   "deadlines": [
-    {
-     "type": "comment",
-     "label": "Comments close",
-     "date": "2026-12-09",
-     "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return"
-    }
-   ],
-   "titleMarkup": "Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
-   "soWhat": {
-    "changed": "Federal Aviation Administration proposed a rule: Conditional Expected Casualty Exception for Failures Resulting in an Uncontrolled Atmospheric Return",
-    "who": "FAA proposes to amend its commercial space launch and reentry licensing regulations to streamline the licensing process and reduce regulatory burden for…",
-    "watch": "Comments close Dec 9, 2026 on federalregister.gov"
-   },
-   "photo": {
-    "src": "img/photos/geo-capitol.webp",
-    "credit": "Photo: Diliff, CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
-    "key": "geo-capitol"
-   },
-   "signal": {
-    "so_what": "Launch providers with upper stages that reenter uncontrolled could face a cheaper licensing case if the rule is finalized.",
-    "n_sources": 1,
-    "signal_title": "FAA moves to ease reentry safety proofs for launch operators",
-    "crux": "FAA proposed letting launch and reentry operators meet the high-consequence safety test for uncontrolled atmospheric returns by showing the vehicle breaks up enough. Two companion proposals filed the same day clarify flight safety limits.",
-    "importance": "Medium",
-    "impact_score": 48,
-    "time_horizon": "Near term",
-    "affected_sectors": [
-     "Space launch",
-     "Aerospace"
-    ],
-    "affected_regions": [
-     "United States"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "fr-2026-22789",
-     "gc-minister-mcguinty-announces-strategic-advancements-for-canad",
-     "ustr-ustr-invites-public-comment-proposed-modifications-section-3"
-    ],
-    "watch_next": "Comments close December 9, 2026 on docket FAA-2026-9942.",
-    "confidence_score": 67,
-    "source_name": "Federal Register",
-    "source_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
-    "published_date": "2026-11-09",
-    "key_number": null,
-    "primary_source": {
-     "name": "Federal Register",
-     "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22784/conditional-expected-casualty-exception-for-failures-resulting-in-an-uncontrolled-atmospheric-return",
-     "kind": "official journal"
-    },
-    "reported_by": null
-   }
-  },
-  {
    "id": "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene",
    "published": "2026-11-07T15:00:00Z",
    "kicker": "Geoeconomics · US Department of Energy",
@@ -7563,89 +7563,6 @@
     "primary_source": {
      "name": "US Department of Energy",
      "url": "https://www.energy.gov/articles/energy-secretary-builds-progress-strengthen-puerto-ricos-energy-reliability",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "gc-hmcs-robert-hampton-gray-participates-in-multiple-arctic-ope",
-   "published": "2026-11-06T15:00:00Z",
-   "kicker": "Arctic · National Defence",
-   "title": "HMCS Robert Hampton Gray participates in multiple Arctic operations during historic coastal transfer",
-   "topics": [
-    "arctic"
-   ],
-   "primary": "arctic",
-   "summary": "On Nov 6, 2026, His Majesty’s Canadian Ship (HMCS) Robert Hampton Gray was welcomed to its new home port of Esquimalt, British Columbia, following successful deployments and an historic coastal transfer through the waters of the Canadian Arctic Archipelago…",
-   "body": "On Nov 6, 2026, His Majesty’s Canadian Ship (HMCS) Robert Hampton Gray was welcomed to its new home port of Esquimalt, British Columbia, following successful deployments and an historic coastal transfer through the waters of the Canadian Arctic Archipelago, which demonstrated the capabilities of the ship and crew.\n\nNational Defence published this news release on Nov 6, 2026. The text above is the release's lead paragraph; the full release is on canada.ca.\n\nWhy it matters: This is the Government of Canada's own announcement. Read the release for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "News release from National Defence"
-   ],
-   "sources": [
-    {
-     "publisher": "National Defence",
-     "date": "2026-11-06",
-     "title": "HMCS Robert Hampton Gray participates in multiple Arctic operations during historic coastal transfer",
-     "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/hmcs-robert-hampton-gray-participates-in-multiple-arctic-operations-during-historic-coastal-transfer.html",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "Government of Canada",
-   "primarySource": {
-    "name": "National Defence",
-    "kind": "Government of Canada news release",
-    "terms": "Lead paragraph with attribution and link (canada.ca terms)"
-   },
-   "deadlines": [],
-   "titleMarkup": "HMCS Robert Hampton Gray participates in multiple Arctic operations during historic coastal transfer",
-   "soWhat": {
-    "changed": "On Nov 6, 2026, His Majesty’s Canadian Ship (HMCS) Robert Hampton Gray was welcomed to its new home port of Esquimalt, British Columbia…",
-    "who": "Arctic governments, Indigenous communities, shipping and defence planners",
-    "watch": "Follow-on regulations, orders or funding details from National Defence"
-   },
-   "photo": {
-    "src": "img/photos/ai-chip.webp",
-    "credit": "Photo: Steve Jurvetson from Menlo Park, USA, CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:A_Wafer_of_the_Latest_D-Wave_Quantum_Computers_(39188583425).jpg",
-    "key": "ai-chip"
-   },
-   "signal": {
-    "so_what": "Ottawa is treating the Northwest Passage as a routine naval route, which strengthens its sovereignty position with allies and shippers.",
-    "n_sources": 1,
-    "signal_title": "Canadian Navy now moves warships between oceans through the Arctic",
-    "crux": "HMCS Robert Hampton Gray finished an 83-day deployment through the Canadian Arctic Archipelago, the first such voyage used to move a ship from the Atlantic to the Pacific fleet, after leading a multinational task group in Operation NANOOK.",
-    "importance": "Medium",
-    "impact_score": 50,
-    "time_horizon": "Medium term",
-    "affected_sectors": [
-     "Defence",
-     "Shipping"
-    ],
-    "affected_regions": [
-     "Canada",
-     "Arctic",
-     "Greenland"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "6ad7c0a0a69d84a91a2bf0be",
-     "6ad66e84a07c63635f9885ef",
-     "6acab8dbf6dba531c0671d32"
-    ],
-    "watch_next": "Next summer's NANOOK deployments and how often the navy repeats the Arctic transfer route.",
-    "confidence_score": 67,
-    "source_name": "National Defence",
-    "source_url": "https://www.canada.ca/en/department-national-defence/news/2026/11/hmcs-robert-hampton-gray-participates-in-multiple-arctic-operations-during-historic-coastal-transfer.html",
-    "published_date": "2026-11-06",
-    "key_number": null,
-    "primary_source": {
-     "name": "National Defence",
-     "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/hmcs-robert-hampton-gray-participates-in-multiple-arctic-operations-during-historic-coastal-transfer.html",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -7824,6 +7741,173 @@
    }
   },
   {
+   "id": "gc-hmcs-robert-hampton-gray-participates-in-multiple-arctic-ope",
+   "published": "2026-11-06T15:00:00Z",
+   "kicker": "Arctic · National Defence",
+   "title": "HMCS Robert Hampton Gray participates in multiple Arctic operations during historic coastal transfer",
+   "topics": [
+    "arctic"
+   ],
+   "primary": "arctic",
+   "summary": "On Nov 6, 2026, His Majesty’s Canadian Ship (HMCS) Robert Hampton Gray was welcomed to its new home port of Esquimalt, British Columbia, following successful deployments and an historic coastal transfer through the waters of the Canadian Arctic Archipelago…",
+   "body": "On Nov 6, 2026, His Majesty’s Canadian Ship (HMCS) Robert Hampton Gray was welcomed to its new home port of Esquimalt, British Columbia, following successful deployments and an historic coastal transfer through the waters of the Canadian Arctic Archipelago, which demonstrated the capabilities of the ship and crew.\n\nNational Defence published this news release on Nov 6, 2026. The text above is the release's lead paragraph; the full release is on canada.ca.\n\nWhy it matters: This is the Government of Canada's own announcement. Read the release for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "News release from National Defence"
+   ],
+   "sources": [
+    {
+     "publisher": "National Defence",
+     "date": "2026-11-06",
+     "title": "HMCS Robert Hampton Gray participates in multiple Arctic operations during historic coastal transfer",
+     "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/hmcs-robert-hampton-gray-participates-in-multiple-arctic-operations-during-historic-coastal-transfer.html",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "Government of Canada",
+   "primarySource": {
+    "name": "National Defence",
+    "kind": "Government of Canada news release",
+    "terms": "Lead paragraph with attribution and link (canada.ca terms)"
+   },
+   "deadlines": [],
+   "titleMarkup": "HMCS Robert Hampton Gray participates in multiple Arctic operations during historic coastal transfer",
+   "soWhat": {
+    "changed": "On Nov 6, 2026, His Majesty’s Canadian Ship (HMCS) Robert Hampton Gray was welcomed to its new home port of Esquimalt, British Columbia…",
+    "who": "Arctic governments, Indigenous communities, shipping and defence planners",
+    "watch": "Follow-on regulations, orders or funding details from National Defence"
+   },
+   "photo": {
+    "src": "img/photos/ai-chip.webp",
+    "credit": "Photo: Steve Jurvetson from Menlo Park, USA, CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Wafer_of_the_Latest_D-Wave_Quantum_Computers_(39188583425).jpg",
+    "key": "ai-chip"
+   },
+   "signal": {
+    "so_what": "Ottawa is treating the Northwest Passage as a routine naval route, which strengthens its sovereignty position with allies and shippers.",
+    "n_sources": 1,
+    "signal_title": "Canadian Navy now moves warships between oceans through the Arctic",
+    "crux": "HMCS Robert Hampton Gray finished an 83-day deployment through the Canadian Arctic Archipelago, the first such voyage used to move a ship from the Atlantic to the Pacific fleet, after leading a multinational task group in Operation NANOOK.",
+    "importance": "Medium",
+    "impact_score": 50,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Defence",
+     "Shipping"
+    ],
+    "affected_regions": [
+     "Canada",
+     "Arctic",
+     "Greenland"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "6ad7c0a0a69d84a91a2bf0be",
+     "6ad66e84a07c63635f9885ef",
+     "6acab8dbf6dba531c0671d32"
+    ],
+    "watch_next": "Next summer's NANOOK deployments and how often the navy repeats the Arctic transfer route.",
+    "confidence_score": 67,
+    "source_name": "National Defence",
+    "source_url": "https://www.canada.ca/en/department-national-defence/news/2026/11/hmcs-robert-hampton-gray-participates-in-multiple-arctic-operations-during-historic-coastal-transfer.html",
+    "published_date": "2026-11-06",
+    "key_number": null,
+    "primary_source": {
+     "name": "National Defence",
+     "url": "https://www.canada.ca/en/department-national-defence/news/2026/11/hmcs-robert-hampton-gray-participates-in-multiple-arctic-operations-during-historic-coastal-transfer.html",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "fr-2026-22789",
+   "published": "2026-11-06T12:00:00Z",
+   "kicker": "Geoeconomics · Federal Register",
+   "title": "The American Declaration of Freedom in Space",
+   "topics": [
+    "geo",
+    "space-satellites"
+   ],
+   "primary": "geo",
+   "summary": "It is America's destiny to explore and expand our frontiers beyond Earth to the farthest depths of space. Today, my Administration reaffirms that our solar system and all of outer space beyond Earth are the province of all humans…",
+   "body": "It is America's destiny to explore and expand our frontiers beyond Earth to the farthest depths of space. Today, my Administration reaffirms that our solar system and all of outer space beyond Earth are the province of all humans, and that our Nation will lead the way in the exploration, development, use, and settlement of these new frontiers--forging an interplanetary civilization founded on the enduring and inalienable rights of freedom and individual liberty. From the intrepid Apollo 11 astronauts who took humanity's first steps on the Moon to the pioneering rovers that explored the surface of Mars, the United States has always blazed a trail into the great unknown, shattering...\n\nDocument type: Presidential document. Agency: Executive Office of the President.\n\nWhy it matters: This is the official text. Check the Federal Register notice for the exact scope, definitions and how to comment.",
+   "stat": null,
+   "keyPoints": [
+    "Presidential document from Executive Office of the President"
+   ],
+   "sources": [
+    {
+     "publisher": "Federal Register",
+     "date": "2026-11-06",
+     "title": "The American Declaration of Freedom in Space",
+     "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "Federal Register",
+   "primarySource": {
+    "name": "Federal Register",
+    "kind": "Official US government publication",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "The American Declaration of Freedom in Space",
+   "soWhat": {
+    "changed": "Executive Office of the President published a presidential document: The American Declaration of Freedom in Space",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Watch for the final rule or implementing guidance from Executive Office of the President"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "A political signal for lunar and space resource ventures; it creates no new license or funding on its own.",
+    "n_sources": 1,
+    "signal_title": "Washington declares outer space open to permanent American presence",
+    "crux": "A presidential proclamation states that the solar system and outer space are open to exploration, development, use and a permanent presence by US citizens under US law and US international obligations.",
+    "importance": "Medium",
+    "impact_score": 45,
+    "time_horizon": "Long term",
+    "affected_sectors": [
+     "Space",
+     "Space resources",
+     "Aerospace"
+    ],
+    "affected_regions": [
+     "United States",
+     "Global"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "fr-2026-22784",
+     "fr-2026-21818",
+     "gg-364032"
+    ],
+    "watch_next": "Agency rules on commercial space activity and allied reactions under the Outer Space Treaty.",
+    "confidence_score": 67,
+    "source_name": "Federal Register",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
+    "published_date": "2026-11-06",
+    "key_number": null,
+    "primary_source": {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
+     "kind": "official journal"
+    },
+    "reported_by": null
+   }
+  },
+  {
    "id": "fr-2026-22735",
    "published": "2026-11-06T12:00:00Z",
    "kicker": "Geoeconomics · Federal Register",
@@ -7912,90 +7996,6 @@
     "primary_source": {
      "name": "Federal Register",
      "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22735/heightened-requirements-for-foreign-importers-of-record",
-     "kind": "official journal"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "fr-2026-22789",
-   "published": "2026-11-06T12:00:00Z",
-   "kicker": "Geoeconomics · Federal Register",
-   "title": "The American Declaration of Freedom in Space",
-   "topics": [
-    "geo",
-    "space-satellites"
-   ],
-   "primary": "geo",
-   "summary": "It is America's destiny to explore and expand our frontiers beyond Earth to the farthest depths of space. Today, my Administration reaffirms that our solar system and all of outer space beyond Earth are the province of all humans…",
-   "body": "It is America's destiny to explore and expand our frontiers beyond Earth to the farthest depths of space. Today, my Administration reaffirms that our solar system and all of outer space beyond Earth are the province of all humans, and that our Nation will lead the way in the exploration, development, use, and settlement of these new frontiers--forging an interplanetary civilization founded on the enduring and inalienable rights of freedom and individual liberty. From the intrepid Apollo 11 astronauts who took humanity's first steps on the Moon to the pioneering rovers that explored the surface of Mars, the United States has always blazed a trail into the great unknown, shattering...\n\nDocument type: Presidential document. Agency: Executive Office of the President.\n\nWhy it matters: This is the official text. Check the Federal Register notice for the exact scope, definitions and how to comment.",
-   "stat": null,
-   "keyPoints": [
-    "Presidential document from Executive Office of the President"
-   ],
-   "sources": [
-    {
-     "publisher": "Federal Register",
-     "date": "2026-11-06",
-     "title": "The American Declaration of Freedom in Space",
-     "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "Federal Register",
-   "primarySource": {
-    "name": "Federal Register",
-    "kind": "Official US government publication",
-    "terms": "Public domain (US government work)"
-   },
-   "deadlines": [],
-   "titleMarkup": "The American Declaration of Freedom in Space",
-   "soWhat": {
-    "changed": "Executive Office of the President published a presidential document: The American Declaration of Freedom in Space",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Watch for the final rule or implementing guidance from Executive Office of the President"
-   },
-   "photo": {
-    "src": "img/photos/geo-capitol.webp",
-    "credit": "Photo: Diliff, CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
-    "key": "geo-capitol"
-   },
-   "signal": {
-    "so_what": "A political signal for lunar and space resource ventures; it creates no new license or funding on its own.",
-    "n_sources": 1,
-    "signal_title": "Washington declares outer space open to permanent American presence",
-    "crux": "A presidential proclamation states that the solar system and outer space are open to exploration, development, use and a permanent presence by US citizens under US law and US international obligations.",
-    "importance": "Medium",
-    "impact_score": 45,
-    "time_horizon": "Long term",
-    "affected_sectors": [
-     "Space",
-     "Space resources",
-     "Aerospace"
-    ],
-    "affected_regions": [
-     "United States",
-     "Global"
-    ],
-    "risk_level": "Medium",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "fr-2026-22784",
-     "fr-2026-21818",
-     "gg-364032"
-    ],
-    "watch_next": "Agency rules on commercial space activity and allied reactions under the Outer Space Treaty.",
-    "confidence_score": 67,
-    "source_name": "Federal Register",
-    "source_url": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
-    "published_date": "2026-11-06",
-    "key_number": null,
-    "primary_source": {
-     "name": "Federal Register",
-     "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22789/the-american-declaration-of-freedom-in-space",
      "kind": "official journal"
     },
     "reported_by": null
@@ -8172,93 +8172,6 @@
    }
   },
   {
-   "id": "fr-2026-22593",
-   "published": "2026-11-05T12:00:00Z",
-   "kicker": "AI Policy · Federal Register",
-   "title": "Medical Devices; Hematology and Pathology Devices",
-   "topics": [
-    "ai"
-   ],
-   "primary": "ai",
-   "summary": "The Food and Drug Administration (FDA) is classifying the digital cervical cytology slide imaging system with artificial intelligence algorithm into class II…",
-   "body": "The Food and Drug Administration (FDA) is classifying the digital cervical cytology slide imaging system with artificial intelligence algorithm into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital cervical cytology slide imaging system with artificial intelligence algorithm. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.\n\nKey dates: This order is effective November 5, 2026. The classification was applicable on January 31, 2024.\n\nDocument type: Final rule. Agency: Health and Human Services, Food and Drug Administration. Docket: Docket No. FDA-2026-N-12384.\n\nWhy it matters: This is the official text. Check the Federal Register notice for the exact scope, definitions and how to comment.",
-   "stat": null,
-   "keyPoints": [
-    "Final rule from Food and Drug Administration",
-    "Takes effect Nov 5, 2026",
-    "Docket Docket No. FDA-2026-N-12384"
-   ],
-   "sources": [
-    {
-     "publisher": "Federal Register",
-     "date": "2026-11-05",
-     "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System With Artificial Intelligence Algorithm",
-     "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "Federal Register",
-   "primarySource": {
-    "name": "Federal Register",
-    "kind": "Official US government publication",
-    "terms": "Public domain (US government work)"
-   },
-   "deadlines": [
-    {
-     "type": "effective",
-     "label": "Takes effect",
-     "date": "2026-11-05",
-     "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology"
-    }
-   ],
-   "titleMarkup": "Medical Devices; Hematology and Pathology Devices",
-   "soWhat": {
-    "changed": "Food and Drug Administration issued a final rule: Medical Devices; Hematology and Pathology Devices",
-    "who": "The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital…",
-    "watch": "Takes effect Nov 5, 2026"
-   },
-   "photo": {
-    "src": "img/photos/geo-capitol.webp",
-    "credit": "Photo: Diliff, CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
-    "key": "geo-capitol"
-   },
-   "signal": {
-    "so_what": "The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital… are most exposed.",
-    "n_sources": 1,
-    "signal_title": "FDA Sets Class II Path for AI Cervical Cytology Imaging",
-    "crux": "FDA final rule classifies digital cervical cytology slide imaging systems with an AI algorithm into class II, giving the device type a defined regulatory pathway.",
-    "importance": "Medium",
-    "impact_score": 42,
-    "time_horizon": "Near term",
-    "affected_sectors": [
-     "Medical devices",
-     "Healthcare AI",
-     "Diagnostics"
-    ],
-    "affected_regions": [
-     "United States"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [],
-    "watch_next": "Special controls attached to the classification and follow-on 510(k) clearances for similar AI pathology tools.",
-    "confidence_score": 67,
-    "source_name": "Federal Register",
-    "source_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
-    "published_date": "2026-11-05",
-    "key_number": null,
-    "primary_source": {
-     "name": "Federal Register",
-     "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
-     "kind": "official journal"
-    },
-    "reported_by": null
-   }
-  },
-  {
    "id": "fr-2026-22617",
    "published": "2026-11-05T12:00:00Z",
    "kicker": "Geoeconomics · Federal Register",
@@ -8345,6 +8258,93 @@
     "primary_source": {
      "name": "Federal Register",
      "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22617/deepwater-port-application-processing-and-licensing",
+     "kind": "official journal"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "fr-2026-22593",
+   "published": "2026-11-05T12:00:00Z",
+   "kicker": "AI Policy · Federal Register",
+   "title": "Medical Devices; Hematology and Pathology Devices",
+   "topics": [
+    "ai"
+   ],
+   "primary": "ai",
+   "summary": "The Food and Drug Administration (FDA) is classifying the digital cervical cytology slide imaging system with artificial intelligence algorithm into class II…",
+   "body": "The Food and Drug Administration (FDA) is classifying the digital cervical cytology slide imaging system with artificial intelligence algorithm into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital cervical cytology slide imaging system with artificial intelligence algorithm. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.\n\nKey dates: This order is effective November 5, 2026. The classification was applicable on January 31, 2024.\n\nDocument type: Final rule. Agency: Health and Human Services, Food and Drug Administration. Docket: Docket No. FDA-2026-N-12384.\n\nWhy it matters: This is the official text. Check the Federal Register notice for the exact scope, definitions and how to comment.",
+   "stat": null,
+   "keyPoints": [
+    "Final rule from Food and Drug Administration",
+    "Takes effect Nov 5, 2026",
+    "Docket Docket No. FDA-2026-N-12384"
+   ],
+   "sources": [
+    {
+     "publisher": "Federal Register",
+     "date": "2026-11-05",
+     "title": "Medical Devices; Hematology and Pathology Devices; Classification of the Digital Cervical Cytology Slide Imaging System With Artificial Intelligence Algorithm",
+     "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "Federal Register",
+   "primarySource": {
+    "name": "Federal Register",
+    "kind": "Official US government publication",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [
+    {
+     "type": "effective",
+     "label": "Takes effect",
+     "date": "2026-11-05",
+     "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology"
+    }
+   ],
+   "titleMarkup": "Medical Devices; Hematology and Pathology Devices",
+   "soWhat": {
+    "changed": "Food and Drug Administration issued a final rule: Medical Devices; Hematology and Pathology Devices",
+    "who": "The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital…",
+    "watch": "Takes effect Nov 5, 2026"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital… are most exposed.",
+    "n_sources": 1,
+    "signal_title": "FDA Sets Class II Path for AI Cervical Cytology Imaging",
+    "crux": "FDA final rule classifies digital cervical cytology slide imaging systems with an AI algorithm into class II, giving the device type a defined regulatory pathway.",
+    "importance": "Medium",
+    "impact_score": 42,
+    "time_horizon": "Near term",
+    "affected_sectors": [
+     "Medical devices",
+     "Healthcare AI",
+     "Diagnostics"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [],
+    "watch_next": "Special controls attached to the classification and follow-on 510(k) clearances for similar AI pathology tools.",
+    "confidence_score": 67,
+    "source_name": "Federal Register",
+    "source_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
+    "published_date": "2026-11-05",
+    "key_number": null,
+    "primary_source": {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
      "kind": "official journal"
     },
     "reported_by": null
@@ -9302,6 +9302,188 @@
    }
   },
   {
+   "id": "eia-68384",
+   "published": "2026-10-30T15:00:00Z",
+   "kicker": "Geoeconomics · US Energy Information Administration",
+   "title": "The share of solar generation with co-located battery storage is increasing",
+   "topics": [
+    "geo",
+    "energy-power"
+   ],
+   "primary": "geo",
+   "summary": "Utility-scale solar developers are increasingly co-locating battery storage with new solar photovoltaic capacity. As of September 2026, over 16% of new utility-scale solar capacity added this year is co-located with operable battery storage…",
+   "body": "Utility-scale solar developers are increasingly co-locating battery storage with new solar photovoltaic capacity. As of September 2026, over 16% of new utility-scale solar capacity added this year is co-located with operable battery storage, compared with 2% in 2017, according to data reported to EIA by operators.\n\nUS Energy Information Administration published this on Oct 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Energy Information Administration. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from US Energy Information Administration",
+    "Published Oct 30, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "US Energy Information Administration",
+     "date": "2026-10-30",
+     "title": "The share of solar generation with co-located battery storage is increasing",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "US Energy Information Administration",
+   "primarySource": {
+    "name": "US Energy Information Administration",
+    "kind": "EIA Today in Energy",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "The share of solar generation with co-located battery storage is increasing",
+   "soWhat": {
+    "changed": "Utility-scale solar developers are increasingly co-locating battery storage with new solar photovoltaic capacity.",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from US Energy Information Administration"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "Growing storage attachment adds to grid-scale battery demand, and with it demand for lithium, graphite and other battery minerals.",
+    "n_sources": 1,
+    "signal_title": "Batteries are becoming standard with new US solar builds",
+    "crux": "EIA reports that as of September 2026 over 16% of new US utility-scale solar capacity added this year is co-located with operable battery storage, a rising share.",
+    "importance": "Medium",
+    "impact_score": 42,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Batteries",
+     "Utilities",
+     "Solar",
+     "Critical minerals"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "fr-2026-22094",
+     "6ac8edbd6722b5b4db1fbb06",
+     "doe-energy-department-announces-5-billion-loan-boost-nuclear-pow"
+    ],
+    "watch_next": "EIA year-end capacity data and whether the co-located share keeps rising into 2027.",
+    "confidence_score": 67,
+    "source_name": "US Energy Information Administration",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+    "published_date": "2026-10-30",
+    "key_number": {
+     "value": "16%",
+     "unit": "",
+     "label": "of new US utility-scale solar capacity",
+     "kind": "percent"
+    },
+    "primary_source": {
+     "name": "US Energy Information Administration",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "doe-energy-department-announces-over-230-million-funding-opportu",
+   "published": "2026-10-30T15:00:00Z",
+   "kicker": "Geoeconomics · US Department of Energy",
+   "title": "Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain…",
+   "topics": [
+    "geo",
+    "energy-power",
+    "strategic-supply-chains"
+   ],
+   "primary": "geo",
+   "summary": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America's electric grid.",
+   "body": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America's electric grid.\n\nUS Department of Energy published this on Oct 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from US Department of Energy",
+    "Published Oct 30, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "US Department of Energy",
+     "date": "2026-10-30",
+     "title": "Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain and Lower Electricity Costs",
+     "url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "US Department of Energy",
+   "primarySource": {
+    "name": "US Department of Energy",
+    "kind": "Department of Energy news release",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain…",
+   "soWhat": {
+    "changed": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America's electric grid.",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from US Department of Energy"
+   },
+   "photo": {
+    "src": "img/photos/grid-power.webp",
+    "credit": "Photo: Foto3821, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
+    "key": "grid-power"
+   },
+   "signal": {
+    "so_what": "Transformer and grid component makers using US-sourced materials gain a funding edge as power demand rises, while foreign suppliers face a policy push against them.",
+    "n_sources": 1,
+    "signal_title": "US funds domestic grid component supply chain to cut import reliance",
+    "crux": "DOE opened the $237 million Grid SCALED funding opportunity: up to $187 million for US-made alternative materials and subcomponents and up to $50 million for refurbishing and reusing grid equipment, the first round of a program authorized up to $375 million.",
+    "importance": "Medium",
+    "impact_score": 55,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Utilities",
+     "Electrical equipment manufacturing",
+     "Transformers",
+     "Metals and materials",
+     "Data centres"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "High",
+    "related_signals": [
+     "6ac8edbd6722b5b4db1fbb14",
+     "6ac8edbd6722b5b4db1fbb0c",
+     "gg-364174"
+    ],
+    "watch_next": "Application deadline, selected projects and the next rounds of DOE's Grid Supply Chain Program",
+    "confidence_score": 67,
+    "source_name": "US Department of Energy",
+    "source_url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
+    "published_date": "2026-10-30",
+    "key_number": {
+     "value": "$237 million",
+     "unit": "",
+     "label": "Grid SCALED funding opportunity",
+     "kind": "money"
+    },
+    "primary_source": {
+     "name": "US Department of Energy",
+     "url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
    "id": "gc-roberts-bank-terminal-2-listed-as-a-project-of-national-inte",
    "published": "2026-10-30T15:00:00Z",
    "kicker": "Geoeconomics · Transport Canada",
@@ -9388,188 +9570,6 @@
     "primary_source": {
      "name": "Transport Canada",
      "url": "https://www.canada.ca/en/transport-canada/news/2026/10/roberts-bank-terminal-2-listed-as-a-project-of-national-interest-to-strengthen-canadas-trade-sovereignty.html",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "doe-energy-department-announces-over-230-million-funding-opportu",
-   "published": "2026-10-30T15:00:00Z",
-   "kicker": "Geoeconomics · US Department of Energy",
-   "title": "Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain…",
-   "topics": [
-    "geo",
-    "energy-power",
-    "strategic-supply-chains"
-   ],
-   "primary": "geo",
-   "summary": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America&#039;s electric grid.",
-   "body": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America&#039;s electric grid.\n\nUS Department of Energy published this on Oct 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from US Department of Energy",
-    "Published Oct 30, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "US Department of Energy",
-     "date": "2026-10-30",
-     "title": "Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain and Lower Electricity Costs",
-     "url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "US Department of Energy",
-   "primarySource": {
-    "name": "US Department of Energy",
-    "kind": "Department of Energy news release",
-    "terms": "Public domain (US government work)"
-   },
-   "deadlines": [],
-   "titleMarkup": "Energy Department Announces Over $230 Million Funding Opportunity to Strengthen America's Grid Supply Chain…",
-   "soWhat": {
-    "changed": "Funding will boost domestic manufacturing, reduce reliance on foreign suppliers, and advance efforts to secure America&#039;s electric grid.",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from US Department of Energy"
-   },
-   "photo": {
-    "src": "img/photos/grid-power.webp",
-    "credit": "Photo: Foto3821, CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
-    "key": "grid-power"
-   },
-   "signal": {
-    "so_what": "Transformer and grid component makers using US-sourced materials gain a funding edge as power demand rises, while foreign suppliers face a policy push against them.",
-    "n_sources": 1,
-    "signal_title": "US funds domestic grid component supply chain to cut import reliance",
-    "crux": "DOE opened the $237 million Grid SCALED funding opportunity: up to $187 million for US-made alternative materials and subcomponents and up to $50 million for refurbishing and reusing grid equipment, the first round of a program authorized up to $375 million.",
-    "importance": "Medium",
-    "impact_score": 55,
-    "time_horizon": "Medium term",
-    "affected_sectors": [
-     "Utilities",
-     "Electrical equipment manufacturing",
-     "Transformers",
-     "Metals and materials",
-     "Data centres"
-    ],
-    "affected_regions": [
-     "United States"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "High",
-    "related_signals": [
-     "6ac8edbd6722b5b4db1fbb14",
-     "6ac8edbd6722b5b4db1fbb0c",
-     "gg-364174"
-    ],
-    "watch_next": "Application deadline, selected projects and the next rounds of DOE's Grid Supply Chain Program",
-    "confidence_score": 67,
-    "source_name": "US Department of Energy",
-    "source_url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
-    "published_date": "2026-10-30",
-    "key_number": {
-     "value": "$237 million",
-     "unit": "",
-     "label": "Grid SCALED funding opportunity",
-     "kind": "money"
-    },
-    "primary_source": {
-     "name": "US Department of Energy",
-     "url": "https://www.energy.gov/articles/energy-department-announces-over-230-million-funding-opportunity-strengthen-americas-grid",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "eia-68384",
-   "published": "2026-10-30T15:00:00Z",
-   "kicker": "Geoeconomics · US Energy Information Administration",
-   "title": "The share of solar generation with co-located battery storage is increasing",
-   "topics": [
-    "geo",
-    "energy-power"
-   ],
-   "primary": "geo",
-   "summary": "Utility-scale solar developers are increasingly co-locating battery storage with new solar photovoltaic capacity. As of September 2026, over 16% of new utility-scale solar capacity added this year is co-located with operable battery storage…",
-   "body": "Utility-scale solar developers are increasingly co-locating battery storage with new solar photovoltaic capacity. As of September 2026, over 16% of new utility-scale solar capacity added this year is co-located with operable battery storage, compared with 2% in 2017, according to data reported to EIA by operators.\n\nUS Energy Information Administration published this on Oct 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Energy Information Administration. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from US Energy Information Administration",
-    "Published Oct 30, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "US Energy Information Administration",
-     "date": "2026-10-30",
-     "title": "The share of solar generation with co-located battery storage is increasing",
-     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "US Energy Information Administration",
-   "primarySource": {
-    "name": "US Energy Information Administration",
-    "kind": "EIA Today in Energy",
-    "terms": "Public domain (US government work)"
-   },
-   "deadlines": [],
-   "titleMarkup": "The share of solar generation with co-located battery storage is increasing",
-   "soWhat": {
-    "changed": "Utility-scale solar developers are increasingly co-locating battery storage with new solar photovoltaic capacity.",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from US Energy Information Administration"
-   },
-   "photo": {
-    "src": "img/photos/geo-capitol.webp",
-    "credit": "Photo: Diliff, CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
-    "key": "geo-capitol"
-   },
-   "signal": {
-    "so_what": "Growing storage attachment adds to grid-scale battery demand, and with it demand for lithium, graphite and other battery minerals.",
-    "n_sources": 1,
-    "signal_title": "Batteries are becoming standard with new US solar builds",
-    "crux": "EIA reports that as of September 2026 over 16% of new US utility-scale solar capacity added this year is co-located with operable battery storage, a rising share.",
-    "importance": "Medium",
-    "impact_score": 42,
-    "time_horizon": "Medium term",
-    "affected_sectors": [
-     "Batteries",
-     "Utilities",
-     "Solar",
-     "Critical minerals"
-    ],
-    "affected_regions": [
-     "United States"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "fr-2026-22094",
-     "6ac8edbd6722b5b4db1fbb06",
-     "doe-energy-department-announces-5-billion-loan-boost-nuclear-pow"
-    ],
-    "watch_next": "EIA year-end capacity data and whether the co-located share keeps rising into 2027.",
-    "confidence_score": 67,
-    "source_name": "US Energy Information Administration",
-    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
-    "published_date": "2026-10-30",
-    "key_number": {
-     "value": "16%",
-     "unit": "",
-     "label": "of new US utility-scale solar capacity",
-     "kind": "percent"
-    },
-    "primary_source": {
-     "name": "US Energy Information Administration",
-     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68384",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -18980,7 +18980,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-11-29T18:20:47+00:00",
+  "asOf": "2026-11-29T19:27:36+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19246,7 +19246,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-11-29T18:20:54+00:00",
+  "asOf": "2026-11-29T19:27:50+00:00",
   "counts": {
    "arctic": 18,
    "ai": 27,
