@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-11-29T01:23:39+00:00",
+ "generated": "2026-11-29T02:28:20+00:00",
  "items": [
   {
    "id": "fr-2026-24231",
@@ -456,93 +456,6 @@
    }
   },
   {
-   "id": "govuk-major-8-billion-investment-to-upgrade-uk-nuclear-submarine-a",
-   "published": "2026-11-26T15:00:00Z",
-   "kicker": "Geoeconomics · UK Ministry of Defence",
-   "title": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
-   "topics": [
-    "geo",
-    "energy-power",
-    "defense-technology"
-   ],
-   "primary": "geo",
-   "summary": "Royal Navy submarines will get back to sea faster under a new multi-billion contract to improve their maintenance, strengthening the UK’s nuclear deterrent while backing British jobs and skills.",
-   "body": "Royal Navy submarines will get back to sea faster under a new multi-billion contract to improve their maintenance, strengthening the UK’s nuclear deterrent while backing British jobs and skills.\n\nUK Ministry of Defence published this on Nov 26, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Ministry of Defence. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from UK Ministry of Defence",
-    "Published Nov 26, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "UK Ministry of Defence",
-     "date": "2026-11-26",
-     "title": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
-     "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "UK Ministry of Defence",
-   "primarySource": {
-    "name": "UK Ministry of Defence",
-    "kind": "GOV.UK news or communication",
-    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
-   },
-   "deadlines": [],
-   "titleMarkup": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
-   "soWhat": {
-    "changed": "Royal Navy submarines will get back to sea faster under a new multi-billion contract to improve their maintenance…",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from UK Ministry of Defence"
-   },
-   "photo": {
-    "src": "img/photos/geo-capitol.webp",
-    "credit": "Photo: Diliff, CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
-    "key": "geo-capitol"
-   },
-   "signal": {
-    "so_what": "UK naval maintenance suppliers gain a long revenue line, and allies get a signal of higher UK undersea readiness.",
-    "n_sources": 1,
-    "signal_title": "UK commits 8 billion pounds to get attack and deterrent submarines back to sea faster",
-    "crux": "The UK Ministry of Defence announced a new multi-billion contract worth about 8 billion pounds to improve Royal Navy submarine maintenance, aiming to raise availability and support the nuclear deterrent.",
-    "importance": "Medium",
-    "impact_score": 52,
-    "time_horizon": "Long term",
-    "affected_sectors": [
-     "Defense",
-     "Shipbuilding",
-     "Naval maintenance",
-     "Nuclear"
-    ],
-    "affected_regions": [
-     "United Kingdom",
-     "North Atlantic"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "govuk-uk-growth-and-security-boosted-as-royal-navy-agrees-export-d",
-     "ustr-ustr-makes-determinations-and-proposes-actions-14-section-30",
-     "govuk-grants-up-to-45-million-boost-uk-growth-as-ministry-of-defen"
-    ],
-    "watch_next": "Contract partners, delivery milestones and any change in UK submarine presence in the North Atlantic and Arctic",
-    "confidence_score": 67,
-    "source_name": "UK Ministry of Defence",
-    "source_url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
-    "published_date": "2026-11-26",
-    "key_number": null,
-    "primary_source": {
-     "name": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
    "id": "ecpress-mex-26-2595",
    "published": "2026-11-26T15:00:00Z",
    "kicker": "Geoeconomics · European Commission",
@@ -715,6 +628,93 @@
     "primary_source": {
      "name": "Innovation, Science and Economic Development Canada",
      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "govuk-major-8-billion-investment-to-upgrade-uk-nuclear-submarine-a",
+   "published": "2026-11-26T15:00:00Z",
+   "kicker": "Geoeconomics · UK Ministry of Defence",
+   "title": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
+   "topics": [
+    "geo",
+    "energy-power",
+    "defense-technology"
+   ],
+   "primary": "geo",
+   "summary": "Royal Navy submarines will get back to sea faster under a new multi-billion contract to improve their maintenance, strengthening the UK’s nuclear deterrent while backing British jobs and skills.",
+   "body": "Royal Navy submarines will get back to sea faster under a new multi-billion contract to improve their maintenance, strengthening the UK’s nuclear deterrent while backing British jobs and skills.\n\nUK Ministry of Defence published this on Nov 26, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Ministry of Defence. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from UK Ministry of Defence",
+    "Published Nov 26, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Ministry of Defence",
+     "date": "2026-11-26",
+     "title": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
+     "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "UK Ministry of Defence",
+   "primarySource": {
+    "name": "UK Ministry of Defence",
+    "kind": "GOV.UK news or communication",
+    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
+   "soWhat": {
+    "changed": "Royal Navy submarines will get back to sea faster under a new multi-billion contract to improve their maintenance…",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from UK Ministry of Defence"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "UK naval maintenance suppliers gain a long revenue line, and allies get a signal of higher UK undersea readiness.",
+    "n_sources": 1,
+    "signal_title": "UK commits 8 billion pounds to get attack and deterrent submarines back to sea faster",
+    "crux": "The UK Ministry of Defence announced a new multi-billion contract worth about 8 billion pounds to improve Royal Navy submarine maintenance, aiming to raise availability and support the nuclear deterrent.",
+    "importance": "Medium",
+    "impact_score": 52,
+    "time_horizon": "Long term",
+    "affected_sectors": [
+     "Defense",
+     "Shipbuilding",
+     "Naval maintenance",
+     "Nuclear"
+    ],
+    "affected_regions": [
+     "United Kingdom",
+     "North Atlantic"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "govuk-uk-growth-and-security-boosted-as-royal-navy-agrees-export-d",
+     "ustr-ustr-makes-determinations-and-proposes-actions-14-section-30",
+     "govuk-grants-up-to-45-million-boost-uk-growth-as-ministry-of-defen"
+    ],
+    "watch_next": "Contract partners, delivery milestones and any change in UK submarine presence in the North Atlantic and Arctic",
+    "confidence_score": 67,
+    "source_name": "UK Ministry of Defence",
+    "source_url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
+    "published_date": "2026-11-26",
+    "key_number": null,
+    "primary_source": {
+     "name": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -1331,6 +1331,92 @@
    }
   },
   {
+   "id": "govuk-new-digital-number-plates-to-help-police-crackdown-on-crimin",
+   "published": "2026-11-24T15:00:00Z",
+   "kicker": "Geoeconomics · UK Department for Transport",
+   "title": "New digital number plates to help police crackdown on criminal drone use",
+   "topics": [
+    "geo",
+    "defense-technology"
+   ],
+   "primary": "geo",
+   "summary": "A London-based trial will help police track and identify drones to prevent unauthorised, dangerous activity and disruption at major events.",
+   "body": "A London-based trial will help police track and identify drones to prevent unauthorised, dangerous activity and disruption at major events.\n\nUK Department for Transport published this on Nov 24, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Department for Transport. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from UK Department for Transport",
+    "Published Nov 24, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Department for Transport",
+     "date": "2026-11-24",
+     "title": "New digital number plates to help police crackdown on criminal drone use",
+     "url": "https://www.gov.uk/government/news/new-digital-number-plates-to-help-police-crackdown-on-criminal-drone-use",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "UK Department for Transport",
+   "primarySource": {
+    "name": "UK Department for Transport",
+    "kind": "GOV.UK news or communication",
+    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
+   },
+   "deadlines": [],
+   "titleMarkup": "New digital number plates to help police crackdown on criminal drone use",
+   "soWhat": {
+    "changed": "A London-based trial will help police track and identify drones to prevent unauthorised, dangerous activity and disruption at major events.",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from UK Department for Transport"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "Counter-drone and remote identification vendors gain a UK proving ground, while drone operators should expect identification duties to tighten.",
+    "n_sources": 1,
+    "signal_title": "UK moves toward remote ID for drones with police tracking trial",
+    "crux": "The UK Department for Transport is backing a London trial of digital number plates that let police track and identify drones at major events.",
+    "importance": "Medium",
+    "impact_score": 42,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Drones and unmanned aviation",
+     "Defence and security",
+     "Aerospace",
+     "Public safety technology"
+    ],
+    "affected_regions": [
+     "United Kingdom",
+     "Europe"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "govuk-grants-up-to-45-million-boost-uk-growth-as-ministry-of-defen",
+     "govuk-more-than-1000-air-defence-missiles-for-ukraine-as-uk-delive",
+     "govuk-ukraines-drone-pioneers-bring-battle-tested-tech-and-high-sk"
+    ],
+    "watch_next": "Trial results and any UK rule making remote identification mandatory for drone operators",
+    "confidence_score": 67,
+    "source_name": "UK Department for Transport",
+    "source_url": "https://www.gov.uk/government/news/new-digital-number-plates-to-help-police-crackdown-on-criminal-drone-use",
+    "published_date": "2026-11-24",
+    "key_number": null,
+    "primary_source": {
+     "name": "UK Department for Transport",
+     "url": "https://www.gov.uk/government/news/new-digital-number-plates-to-help-police-crackdown-on-criminal-drone-use",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
    "id": "govuk-142-million-navy-investment-strengthens-uk-security-and-brit",
    "published": "2026-11-24T15:00:00Z",
    "kicker": "Geoeconomics · UK Ministry of Defence",
@@ -1417,92 +1503,6 @@
     "primary_source": {
      "name": "UK Ministry of Defence",
      "url": "https://www.gov.uk/government/news/142-million-navy-investment-strengthens-uk-security-and-british-jobs",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "govuk-new-digital-number-plates-to-help-police-crackdown-on-crimin",
-   "published": "2026-11-24T15:00:00Z",
-   "kicker": "Geoeconomics · UK Department for Transport",
-   "title": "New digital number plates to help police crackdown on criminal drone use",
-   "topics": [
-    "geo",
-    "defense-technology"
-   ],
-   "primary": "geo",
-   "summary": "A London-based trial will help police track and identify drones to prevent unauthorised, dangerous activity and disruption at major events.",
-   "body": "A London-based trial will help police track and identify drones to prevent unauthorised, dangerous activity and disruption at major events.\n\nUK Department for Transport published this on Nov 24, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Department for Transport. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from UK Department for Transport",
-    "Published Nov 24, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "UK Department for Transport",
-     "date": "2026-11-24",
-     "title": "New digital number plates to help police crackdown on criminal drone use",
-     "url": "https://www.gov.uk/government/news/new-digital-number-plates-to-help-police-crackdown-on-criminal-drone-use",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "UK Department for Transport",
-   "primarySource": {
-    "name": "UK Department for Transport",
-    "kind": "GOV.UK news or communication",
-    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
-   },
-   "deadlines": [],
-   "titleMarkup": "New digital number plates to help police crackdown on criminal drone use",
-   "soWhat": {
-    "changed": "A London-based trial will help police track and identify drones to prevent unauthorised, dangerous activity and disruption at major events.",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from UK Department for Transport"
-   },
-   "photo": {
-    "src": "img/photos/geo-capitol.webp",
-    "credit": "Photo: Diliff, CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
-    "key": "geo-capitol"
-   },
-   "signal": {
-    "so_what": "Counter-drone and remote identification vendors gain a UK proving ground, while drone operators should expect identification duties to tighten.",
-    "n_sources": 1,
-    "signal_title": "UK moves toward remote ID for drones with police tracking trial",
-    "crux": "The UK Department for Transport is backing a London trial of digital number plates that let police track and identify drones at major events.",
-    "importance": "Medium",
-    "impact_score": 42,
-    "time_horizon": "Medium term",
-    "affected_sectors": [
-     "Drones and unmanned aviation",
-     "Defence and security",
-     "Aerospace",
-     "Public safety technology"
-    ],
-    "affected_regions": [
-     "United Kingdom",
-     "Europe"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "govuk-grants-up-to-45-million-boost-uk-growth-as-ministry-of-defen",
-     "govuk-more-than-1000-air-defence-missiles-for-ukraine-as-uk-delive",
-     "govuk-ukraines-drone-pioneers-bring-battle-tested-tech-and-high-sk"
-    ],
-    "watch_next": "Trial results and any UK rule making remote identification mandatory for drone operators",
-    "confidence_score": 67,
-    "source_name": "UK Department for Transport",
-    "source_url": "https://www.gov.uk/government/news/new-digital-number-plates-to-help-police-crackdown-on-criminal-drone-use",
-    "published_date": "2026-11-24",
-    "key_number": null,
-    "primary_source": {
-     "name": "UK Department for Transport",
-     "url": "https://www.gov.uk/government/news/new-digital-number-plates-to-help-police-crackdown-on-criminal-drone-use",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -11036,27 +11036,27 @@
     "id": "wb-copper",
     "kind": "price",
     "title": "Copper price",
-    "value": "$14,508",
+    "value": "$11,785",
     "unit": "per tonne",
-    "change": "+35% vs a year earlier",
+    "change": "+32% vs a year earlier",
     "series": [
-     10740.0,
+     8916.3,
+     8991.4,
+     9330.6,
+     9739.7,
+     9176.8,
+     9533.0,
+     9835.1,
+     9770.6,
+     9669.6,
+     9983.8,
+     10739.9,
      10812.0,
-     11785.0,
-     13012.0,
-     12951.0,
-     12529.0,
-     12951.0,
-     13543.0,
-     13552.0,
-     13543.0,
-     14326.0,
-     14474.0,
-     14508.0
+     11785.2
     ],
     "seriesLabel": "Monthly average, last 13 months",
-    "asOf": "2026-10",
-    "asOfLabel": "Oct 2026",
+    "asOf": "2025-12",
+    "asOfLabel": "Dec 2025",
     "source": "World Bank Commodity Price Data (Pink Sheet)",
     "license": "CC BY 4.0",
     "url": "https://www.worldbank.org/en/research/commodity-markets"
@@ -15031,27 +15031,27 @@
     "id": "wb-copper",
     "kind": "price",
     "title": "Copper price",
-    "value": "$14,508",
+    "value": "$11,785",
     "unit": "per tonne",
-    "change": "+35% vs a year earlier",
+    "change": "+32% vs a year earlier",
     "series": [
-     10740.0,
+     8916.3,
+     8991.4,
+     9330.6,
+     9739.7,
+     9176.8,
+     9533.0,
+     9835.1,
+     9770.6,
+     9669.6,
+     9983.8,
+     10739.9,
      10812.0,
-     11785.0,
-     13012.0,
-     12951.0,
-     12529.0,
-     12951.0,
-     13543.0,
-     13552.0,
-     13543.0,
-     14326.0,
-     14474.0,
-     14508.0
+     11785.2
     ],
     "seriesLabel": "Monthly average, last 13 months",
-    "asOf": "2026-10",
-    "asOfLabel": "Oct 2026",
+    "asOf": "2025-12",
+    "asOfLabel": "Dec 2025",
     "source": "World Bank Commodity Price Data (Pink Sheet)",
     "license": "CC BY 4.0",
     "url": "https://www.worldbank.org/en/research/commodity-markets"
@@ -18745,27 +18745,27 @@
    "id": "wb-copper",
    "kind": "price",
    "title": "Copper price",
-   "value": "$14,508",
+   "value": "$11,785",
    "unit": "per tonne",
-   "change": "+35% vs a year earlier",
+   "change": "+32% vs a year earlier",
    "series": [
-    10740.0,
+    8916.3,
+    8991.4,
+    9330.6,
+    9739.7,
+    9176.8,
+    9533.0,
+    9835.1,
+    9770.6,
+    9669.6,
+    9983.8,
+    10739.9,
     10812.0,
-    11785.0,
-    13012.0,
-    12951.0,
-    12529.0,
-    12951.0,
-    13543.0,
-    13552.0,
-    13543.0,
-    14326.0,
-    14474.0,
-    14508.0
+    11785.2
    ],
    "seriesLabel": "Monthly average, last 13 months",
-   "asOf": "2026-10",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2025-12",
+   "asOfLabel": "Dec 2025",
    "source": "World Bank Commodity Price Data (Pink Sheet)",
    "license": "CC BY 4.0",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
@@ -18777,27 +18777,27 @@
    "id": "wb-nickel",
    "kind": "price",
    "title": "Nickel price",
-   "value": "$15,436",
+   "value": "$14,884",
    "unit": "per tonne",
-   "change": "+2% vs a year earlier",
+   "change": "-4% vs a year earlier",
    "series": [
-    15092.0,
-    14671.0,
-    14884.0,
-    17769.0,
-    17173.0,
-    17076.0,
-    17962.0,
-    18806.0,
-    17588.0,
-    16651.0,
-    16751.0,
-    16324.0,
-    15436.0
+    15444.9,
+    15394.1,
+    15288.1,
+    16065.7,
+    15113.3,
+    15345.8,
+    15003.1,
+    15034.0,
+    14949.2,
+    15105.6,
+    15092.1,
+    14670.8,
+    14884.0
    ],
    "seriesLabel": "Monthly average, last 13 months",
-   "asOf": "2026-10",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2025-12",
+   "asOfLabel": "Dec 2025",
    "source": "World Bank Commodity Price Data (Pink Sheet)",
    "license": "CC BY 4.0",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
@@ -18809,27 +18809,27 @@
    "id": "wb-aluminum",
    "kind": "price",
    "title": "Aluminum price",
-   "value": "$3,061",
+   "value": "$2,876",
    "unit": "per tonne",
-   "change": "+10% vs a year earlier",
+   "change": "+13% vs a year earlier",
    "series": [
-    2793.0,
-    2819.0,
-    2876.0,
-    3142.0,
-    3065.0,
-    3373.0,
-    3600.0,
-    3666.0,
-    3439.0,
-    3161.0,
-    3251.0,
-    3283.0,
-    3061.0
+    2541.0,
+    2573.4,
+    2657.6,
+    2658.3,
+    2371.6,
+    2448.8,
+    2526.0,
+    2606.4,
+    2597.3,
+    2653.3,
+    2793.1,
+    2819.1,
+    2875.5
    ],
    "seriesLabel": "Monthly average, last 13 months",
-   "asOf": "2026-10",
-   "asOfLabel": "Oct 2026",
+   "asOf": "2025-12",
+   "asOfLabel": "Dec 2025",
    "source": "World Bank Commodity Price Data (Pink Sheet)",
    "license": "CC BY 4.0",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
@@ -18980,7 +18980,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-11-29T01:23:36+00:00",
+  "asOf": "2026-11-29T02:28:17+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19246,7 +19246,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-11-29T01:23:39+00:00",
+  "asOf": "2026-11-29T02:28:20+00:00",
   "counts": {
    "arctic": 18,
    "ai": 27,
