@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-11-30T14:22:10+00:00",
+ "generated": "2026-11-30T15:26:16+00:00",
  "items": [
   {
    "id": "ecpress-ip-26-2617",
@@ -90,6 +90,97 @@
     "primary_source": {
      "name": "European Commission",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "govuk-how-we-protected-the-uk-and-space-in-october-2026",
+   "published": "2026-11-30T15:00:00Z",
+   "kicker": "Geoeconomics · UK Ministry of Defence",
+   "title": "How we protected the UK and space in October 2026",
+   "topics": [
+    "geo",
+    "space-satellites"
+   ],
+   "primary": "geo",
+   "summary": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
+   "body": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.\n\nUK Ministry of Defence published this on Nov 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Ministry of Defence. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from UK Ministry of Defence",
+    "Published Nov 30, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Ministry of Defence",
+     "date": "2026-11-30",
+     "title": "How we protected the UK and space in October 2026",
+     "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "UK Ministry of Defence",
+   "primarySource": {
+    "name": "UK Ministry of Defence",
+    "kind": "GOV.UK news or communication",
+    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
+   },
+   "deadlines": [],
+   "titleMarkup": "How we protected the UK and space in October 2026",
+   "soWhat": {
+    "changed": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from UK Ministry of Defence"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "Satellite operators and insurers face a steadily denser orbit, which strengthens the case for space domain awareness and debris rules.",
+    "n_sources": 1,
+    "signal_title": "UK space tracking shows orbit crowding keeps climbing",
+    "crux": "UK National Space Operations Centre October report: tracked in-orbit objects rose by a net 201 to 35,463, collision risks to UK-licensed satellites rose 13% on September, 59 objects re-entered, and no new break-ups.",
+    "importance": "Low",
+    "impact_score": 34,
+    "time_horizon": "Long term",
+    "affected_sectors": [
+     "Space",
+     "Defence",
+     "Telecommunications",
+     "Insurance"
+    ],
+    "affected_regions": [
+     "United Kingdom",
+     "Global"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "6ad66e84a07c63635f98860f",
+     "gc-government-of-canada-launches-consultations-on-a-new-canadia",
+     "gc-minister-mcguinty-announces-strategic-advancements-for-canad"
+    ],
+    "watch_next": "November NSpOC report and any UK licensing or debris mitigation changes",
+    "confidence_score": 67,
+    "source_name": "UK Ministry of Defence",
+    "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+    "published_date": "2026-11-30",
+    "key_number": {
+     "value": "13%",
+     "unit": "",
+     "label": "on September",
+     "kind": "percent"
+    },
+    "primary_source": {
+     "name": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -12233,8 +12324,8 @@
     "opportunity_level": "High",
     "related_signals": [
      "gc-minister-mcguinty-announces-strategic-advancements-for-canad",
-     "6ad66e84a07c63635f98860f",
-     "gc-minister-anand-announces-additional-sanctions-to-reduce-russ"
+     "govuk-how-we-protected-the-uk-and-space-in-october-2026",
+     "6ad66e84a07c63635f98860f"
     ],
     "watch_next": "Consultation deadline, draft legislation, and details of the PNT resilience measures.",
     "confidence_score": 67,
@@ -19072,24 +19163,24 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-11-30T14:22:02+00:00",
+  "asOf": "2026-11-30T15:25:50+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
     "7": {
-     "cur": 3,
+     "cur": 4,
      "prev": 4,
-     "dir": "down",
+     "dir": "steady",
      "reliable": false
     },
     "30": {
-     "cur": 10,
+     "cur": 11,
      "prev": 17,
      "dir": "down",
      "reliable": false
     },
     "90": {
-     "cur": 27,
+     "cur": 28,
      "prev": 3,
      "dir": "up",
      "reliable": false
@@ -19118,8 +19209,8 @@
    "arctic": {
     "7": {
      "cur": 1,
-     "prev": 1,
-     "dir": "steady",
+     "prev": 0,
+     "dir": "up",
      "reliable": false
     },
     "30": {
@@ -19138,7 +19229,7 @@
    "cyber-digital-sovereignty": {
     "7": {
      "cur": 0,
-     "prev": 2,
+     "prev": 1,
      "dir": "down",
      "reliable": false
     },
@@ -19217,19 +19308,19 @@
    },
    "geo": {
     "7": {
-     "cur": 16,
+     "cur": 15,
      "prev": 24,
      "dir": "down",
      "reliable": false
     },
     "30": {
-     "cur": 85,
+     "cur": 86,
      "prev": 36,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 121,
+     "cur": 122,
      "prev": 2,
      "dir": "up",
      "reliable": false
@@ -19238,7 +19329,7 @@
    "minerals": {
     "7": {
      "cur": 3,
-     "prev": 1,
+     "prev": 0,
      "dir": "up",
      "reliable": false
     },
@@ -19277,19 +19368,19 @@
    },
    "space-satellites": {
     "7": {
-     "cur": 0,
+     "cur": 1,
      "prev": 1,
-     "dir": "down",
+     "dir": "steady",
      "reliable": false
     },
     "30": {
-     "cur": 5,
+     "cur": 6,
      "prev": 5,
      "dir": "steady",
      "reliable": false
     },
     "90": {
-     "cur": 10,
+     "cur": 11,
      "prev": 0,
      "dir": "up",
      "reliable": false
@@ -19317,9 +19408,9 @@
    },
    "trade-sanctions": {
     "7": {
-     "cur": 10,
-     "prev": 6,
-     "dir": "up",
+     "cur": 8,
+     "prev": 8,
+     "dir": "steady",
      "reliable": false
     },
     "30": {
@@ -19338,12 +19429,12 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-11-30T14:22:10+00:00",
+  "asOf": "2026-11-30T15:26:16+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
    "minerals": 24,
-   "geo": 128,
+   "geo": 129,
    "ai-investment-infrastructure": 9,
    "energy-power": 21,
    "trade-sanctions": 47,
@@ -19352,7 +19443,7 @@
    "semiconductors": 5,
    "economic-security": 3,
    "cyber-digital-sovereignty": 8,
-   "space-satellites": 10
+   "space-satellites": 11
   },
   "live": [
    "arctic",
