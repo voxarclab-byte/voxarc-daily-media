@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-11-30T11:22:01+00:00",
+ "generated": "2026-11-30T12:24:05+00:00",
  "items": [
   {
    "id": "ecpress-ip-26-2617",
@@ -19072,7 +19072,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-11-30T11:21:36+00:00",
+  "asOf": "2026-11-30T12:23:56+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19137,9 +19137,9 @@
    },
    "cyber-digital-sovereignty": {
     "7": {
-     "cur": 1,
-     "prev": 1,
-     "dir": "steady",
+     "cur": 0,
+     "prev": 2,
+     "dir": "down",
      "reliable": false
     },
     "30": {
@@ -19158,7 +19158,7 @@
    "defense-technology": {
     "7": {
      "cur": 3,
-     "prev": 11,
+     "prev": 10,
      "dir": "down",
      "reliable": false
     },
@@ -19217,19 +19217,19 @@
    },
    "geo": {
     "7": {
-     "cur": 17,
-     "prev": 23,
+     "cur": 16,
+     "prev": 24,
      "dir": "down",
      "reliable": false
     },
     "30": {
-     "cur": 84,
+     "cur": 85,
      "prev": 36,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 120,
+     "cur": 121,
      "prev": 2,
      "dir": "up",
      "reliable": false
@@ -19318,18 +19318,18 @@
    "trade-sanctions": {
     "7": {
      "cur": 10,
-     "prev": 5,
+     "prev": 6,
      "dir": "up",
      "reliable": false
     },
     "30": {
-     "cur": 35,
+     "cur": 36,
      "prev": 6,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 41,
+     "cur": 42,
      "prev": 0,
      "dir": "up",
      "reliable": false
@@ -19338,7 +19338,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-11-30T11:22:01+00:00",
+  "asOf": "2026-11-30T12:24:05+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
