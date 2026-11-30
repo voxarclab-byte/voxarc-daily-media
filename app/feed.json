@@ -1,8 +1,100 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-11-30T04:27:37+00:00",
+ "generated": "2026-11-30T11:22:01+00:00",
  "items": [
+  {
+   "id": "ecpress-ip-26-2617",
+   "published": "2026-11-30T15:00:00Z",
+   "kicker": "AI Policy · European Commission",
+   "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+   "topics": [
+    "ai"
+   ],
+   "primary": "ai",
+   "summary": "European Commission Press release Brussels, 30 Nov 2026 Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI…",
+   "body": "European Commission Press release Brussels, 30 Nov 2026 Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe, Special Envoy for Industrial AI, outlining how Europe can seize industrial artificial intelligence (AI) to drive growth and competitiveness.\n\nEuropean Commission published this on Nov 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from European Commission. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from European Commission",
+    "Published Nov 30, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "European Commission",
+     "date": "2026-11-30",
+     "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+     "kind": "official"
+    },
+    {
+     "publisher": "European Commission",
+     "date": "2026-11-30",
+     "title": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
+     "note": "Official document (merged duplicate ecpress-statement-26-2618)",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "European Commission",
+   "primarySource": {
+    "name": "European Commission",
+    "kind": "European Commission press release",
+    "terms": "© European Union (reuse under Decision 2011/833/EU), attributed with link"
+   },
+   "deadlines": [],
+   "titleMarkup": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+   "soWhat": {
+    "changed": "European Commission Press release Brussels, 30 Nov 2026 Today, Commission President Ursula von der Leyen received a blueprint from Jim Hagemann Snabe…",
+    "who": "AI developers, compute and cloud providers, and the firms that deploy their models",
+    "watch": "Follow-on measures or implementation details from European Commission"
+   },
+   "photo": {
+    "src": "img/photos/geo-eu.webp",
+    "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "key": "geo-eu"
+   },
+   "signal": {
+    "so_what": "Industrial AI vendors, manufacturers and policy teams should expect follow-on EU measures and funding framed around this blueprint.",
+    "n_sources": 2,
+    "signal_title": "EU sets up an industrial AI push as its next competitiveness lever",
+    "crux": "Commission President von der Leyen received a blueprint on industrial AI from Special Envoy Jim Hagemann Snabe on 30 Nov 2026, setting up proposals to bring AI into Europe's industrial base.",
+    "importance": "Medium",
+    "impact_score": 55,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Artificial Intelligence",
+     "Manufacturing",
+     "Industrial Policy",
+     "Technology"
+    ],
+    "affected_regions": [
+     "European Union"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "High",
+    "related_signals": [
+     "ustr-ustr-makes-determinations-and-proposes-actions-14-section-30",
+     "eu-32026r2487",
+     "eu-32026r2382"
+    ],
+    "watch_next": "Whether the Commission turns the blueprint's recommendations into legislative proposals or funding calls",
+    "confidence_score": 79,
+    "source_name": "European Commission",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+    "published_date": "2026-11-30",
+    "key_number": null,
+    "primary_source": {
+     "name": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
   {
    "id": "fr-2026-24231",
    "published": "2026-11-30T12:00:00Z",
@@ -543,95 +635,6 @@
    }
   },
   {
-   "id": "ecpress-mex-26-2595",
-   "published": "2026-11-26T15:00:00Z",
-   "kicker": "Geoeconomics · European Commission",
-   "title": "Daily News 26/ 11/ 2026",
-   "topics": [
-    "geo",
-    "strategic-supply-chains"
-   ],
-   "primary": "geo",
-   "summary": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific P...",
-   "body": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific P...\n\nEuropean Commission published this on Nov 26, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from European Commission. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from European Commission",
-    "Published Nov 26, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "European Commission",
-     "date": "2026-11-26",
-     "title": "Daily News 26/ 11/ 2026",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "European Commission",
-   "primarySource": {
-    "name": "European Commission",
-    "kind": "European Commission press release",
-    "terms": "© European Union (reuse under Decision 2011/833/EU), attributed with link"
-   },
-   "deadlines": [],
-   "titleMarkup": "Daily News 26/ 11/ 2026",
-   "soWhat": {
-    "changed": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the…",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from European Commission"
-   },
-   "photo": {
-    "src": "img/photos/geo-eu.webp",
-    "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
-    "key": "geo-eu"
-   },
-   "signal": {
-    "so_what": "Firms reliant on concentrated inputs could see earlier coordinated warnings across two large trade blocs, reducing single-supplier shock exposure.",
-    "n_sources": 1,
-    "signal_title": "EU and CPTPP bloc set up joint supply chain early warning",
-    "crux": "The European Commission announced on Nov 26, 2026 that the EU and members of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership launched a Supply Chain Early Warning Network.",
-    "importance": "Medium",
-    "impact_score": 56,
-    "time_horizon": "Medium term",
-    "affected_sectors": [
-     "Trade policy",
-     "Critical minerals",
-     "Semiconductors",
-     "Logistics",
-     "Manufacturing"
-    ],
-    "affected_regions": [
-     "European Union",
-     "Asia-Pacific",
-     "Canada",
-     "Japan"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "fr-2026-22735",
-     "eu-32026d2622",
-     "fr-2026-24149"
-    ],
-    "watch_next": "Which goods and inputs the network will monitor first and how alerts tie into stockpiling or export control coordination",
-    "confidence_score": 67,
-    "source_name": "European Commission",
-    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
-    "published_date": "2026-11-26",
-    "key_number": null,
-    "primary_source": {
-     "name": "European Commission",
-     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
    "id": "gc-government-of-canada-boosts-the-ai-compute-access-fund-with-",
    "published": "2026-11-26T15:00:00Z",
    "kicker": "AI Policy · Innovation, Science and Economic Development Canada",
@@ -715,6 +718,95 @@
     "primary_source": {
      "name": "Innovation, Science and Economic Development Canada",
      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "ecpress-mex-26-2595",
+   "published": "2026-11-26T15:00:00Z",
+   "kicker": "Geoeconomics · European Commission",
+   "title": "Daily News 26/ 11/ 2026",
+   "topics": [
+    "geo",
+    "strategic-supply-chains"
+   ],
+   "primary": "geo",
+   "summary": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific P...",
+   "body": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific P...\n\nEuropean Commission published this on Nov 26, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from European Commission. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from European Commission",
+    "Published Nov 26, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "European Commission",
+     "date": "2026-11-26",
+     "title": "Daily News 26/ 11/ 2026",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "European Commission",
+   "primarySource": {
+    "name": "European Commission",
+    "kind": "European Commission press release",
+    "terms": "© European Union (reuse under Decision 2011/833/EU), attributed with link"
+   },
+   "deadlines": [],
+   "titleMarkup": "Daily News 26/ 11/ 2026",
+   "soWhat": {
+    "changed": "European Commission Daily news Brussels, 26 Nov 2026 EU launches Supply Chain Early Warning Network with Trans-Pacific bloc The EU and the members of the…",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from European Commission"
+   },
+   "photo": {
+    "src": "img/photos/geo-eu.webp",
+    "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "key": "geo-eu"
+   },
+   "signal": {
+    "so_what": "Firms reliant on concentrated inputs could see earlier coordinated warnings across two large trade blocs, reducing single-supplier shock exposure.",
+    "n_sources": 1,
+    "signal_title": "EU and CPTPP bloc set up joint supply chain early warning",
+    "crux": "The European Commission announced on Nov 26, 2026 that the EU and members of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership launched a Supply Chain Early Warning Network.",
+    "importance": "Medium",
+    "impact_score": 56,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Trade policy",
+     "Critical minerals",
+     "Semiconductors",
+     "Logistics",
+     "Manufacturing"
+    ],
+    "affected_regions": [
+     "European Union",
+     "Asia-Pacific",
+     "Canada",
+     "Japan"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "fr-2026-22735",
+     "eu-32026d2622",
+     "fr-2026-24149"
+    ],
+    "watch_next": "Which goods and inputs the network will monitor first and how alerts tie into stockpiling or export control coordination",
+    "confidence_score": 67,
+    "source_name": "European Commission",
+    "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
+    "published_date": "2026-11-26",
+    "key_number": null,
+    "primary_source": {
+     "name": "European Commission",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2595",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -1116,8 +1208,8 @@
      0,
      1,
      1,
-     0,
-     3,
+     2,
+     1,
      0,
      0,
      0,
@@ -1127,13 +1219,12 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      1,
      1
     ],
     "weeklyEntityList": [
-     0,
      0,
      0,
      0,
@@ -1184,11 +1275,12 @@
      0,
      0,
      0,
+     0,
      1
     ],
     "weeklyLabel": "Final rules per week, last 52 weeks",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "Federal Register API, Bureau of Industry and Security",
     "license": "Public domain (US government work)",
     "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
@@ -6372,7 +6464,7 @@
     "related_signals": [
      "ecpress-ac-26-2477",
      "6ace51427d6da06c8ebdbde8",
-     "fr-2026-23529"
+     "ecpress-ip-26-2617"
     ],
     "watch_next": "The application date in the act's final article on EUR-Lex and which AI Act obligations the rules cover",
     "confidence_score": 67,
@@ -12429,11 +12521,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.54M km²",
+    "value": "9.68M km²",
     "unit": "daily extent",
-    "change": "-1.96M km² vs the 1981–2010 average for the date",
+    "change": "-1.86M km² vs the 1981–2010 average for the date",
     "series": [
-     7.755,
      7.84,
      8.016,
      8.135,
@@ -12462,14 +12553,11 @@
      9.473,
      9.46,
      9.549,
-     9.536
+     9.536,
+     9.678
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-08-31",
-      4.838
-     ],
      [
       "2026-09-01",
       4.733
@@ -12825,11 +12913,15 @@
      [
       "2026-11-28",
       9.536
+     ],
+     [
+      "2026-11-29",
+      9.678
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-28",
-    "asOfLabel": "Nov 28, 2026",
+    "asOf": "2026-11-29",
+    "asOfLabel": "Nov 29, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -13295,8 +13387,8 @@
      0,
      1,
      1,
-     0,
-     3,
+     2,
+     1,
      0,
      0,
      0,
@@ -13306,13 +13398,12 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      1,
      1
     ],
     "weeklyEntityList": [
-     0,
      0,
      0,
      0,
@@ -13363,11 +13454,12 @@
      0,
      0,
      0,
+     0,
      1
     ],
     "weeklyLabel": "Final rules per week, last 52 weeks",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "Federal Register API, Bureau of Industry and Security",
     "license": "Public domain (US government work)",
     "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
@@ -13557,8 +13649,8 @@
      0,
      1,
      1,
-     0,
-     3,
+     2,
+     1,
      0,
      0,
      0,
@@ -13568,13 +13660,12 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      1,
      1
     ],
     "weeklyEntityList": [
-     0,
      0,
      0,
      0,
@@ -13625,11 +13716,12 @@
      0,
      0,
      0,
+     0,
      1
     ],
     "weeklyLabel": "Final rules per week, last 52 weeks",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "Federal Register API, Bureau of Industry and Security",
     "license": "Public domain (US government work)",
     "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
@@ -14323,11 +14415,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.54M km²",
+    "value": "9.68M km²",
     "unit": "daily extent",
-    "change": "-1.96M km² vs the 1981–2010 average for the date",
+    "change": "-1.86M km² vs the 1981–2010 average for the date",
     "series": [
-     7.755,
      7.84,
      8.016,
      8.135,
@@ -14356,14 +14447,11 @@
      9.473,
      9.46,
      9.549,
-     9.536
+     9.536,
+     9.678
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-08-31",
-      4.838
-     ],
      [
       "2026-09-01",
       4.733
@@ -14719,11 +14807,15 @@
      [
       "2026-11-28",
       9.536
+     ],
+     [
+      "2026-11-29",
+      9.678
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-28",
-    "asOfLabel": "Nov 28, 2026",
+    "asOf": "2026-11-29",
+    "asOfLabel": "Nov 29, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -15357,11 +15449,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.54M km²",
+    "value": "9.68M km²",
     "unit": "daily extent",
-    "change": "-1.96M km² vs the 1981–2010 average for the date",
+    "change": "-1.86M km² vs the 1981–2010 average for the date",
     "series": [
-     7.755,
      7.84,
      8.016,
      8.135,
@@ -15390,14 +15481,11 @@
      9.473,
      9.46,
      9.549,
-     9.536
+     9.536,
+     9.678
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-08-31",
-      4.838
-     ],
      [
       "2026-09-01",
       4.733
@@ -15753,11 +15841,15 @@
      [
       "2026-11-28",
       9.536
+     ],
+     [
+      "2026-11-29",
+      9.678
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-28",
-    "asOfLabel": "Nov 28, 2026",
+    "asOf": "2026-11-29",
+    "asOfLabel": "Nov 29, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -16107,11 +16199,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.54M km²",
+    "value": "9.68M km²",
     "unit": "daily extent",
-    "change": "-1.96M km² vs the 1981–2010 average for the date",
+    "change": "-1.86M km² vs the 1981–2010 average for the date",
     "series": [
-     7.755,
      7.84,
      8.016,
      8.135,
@@ -16140,14 +16231,11 @@
      9.473,
      9.46,
      9.549,
-     9.536
+     9.536,
+     9.678
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-08-31",
-      4.838
-     ],
      [
       "2026-09-01",
       4.733
@@ -16503,11 +16591,15 @@
      [
       "2026-11-28",
       9.536
+     ],
+     [
+      "2026-11-29",
+      9.678
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-28",
-    "asOfLabel": "Nov 28, 2026",
+    "asOf": "2026-11-29",
+    "asOfLabel": "Nov 29, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -16753,11 +16845,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.54M km²",
+    "value": "9.68M km²",
     "unit": "daily extent",
-    "change": "-1.96M km² vs the 1981–2010 average for the date",
+    "change": "-1.86M km² vs the 1981–2010 average for the date",
     "series": [
-     7.755,
      7.84,
      8.016,
      8.135,
@@ -16786,14 +16877,11 @@
      9.473,
      9.46,
      9.549,
-     9.536
+     9.536,
+     9.678
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-08-31",
-      4.838
-     ],
      [
       "2026-09-01",
       4.733
@@ -17149,11 +17237,15 @@
      [
       "2026-11-28",
       9.536
+     ],
+     [
+      "2026-11-29",
+      9.678
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-28",
-    "asOfLabel": "Nov 28, 2026",
+    "asOf": "2026-11-29",
+    "asOfLabel": "Nov 29, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -18333,11 +18425,10 @@
    "id": "nsidc-ice",
    "kind": "level",
    "title": "Arctic sea-ice extent",
-   "value": "9.54M km²",
+   "value": "9.68M km²",
    "unit": "daily extent",
-   "change": "-1.96M km² vs the 1981–2010 average for the date",
+   "change": "-1.86M km² vs the 1981–2010 average for the date",
    "series": [
-    7.755,
     7.84,
     8.016,
     8.135,
@@ -18366,19 +18457,16 @@
     9.473,
     9.46,
     9.549,
-    9.536
+    9.536,
+    9.678
    ],
    "seriesLabel": "Daily, last 30 days",
-   "asOf": "2026-11-28",
-   "asOfLabel": "Nov 28, 2026",
+   "asOf": "2026-11-29",
+   "asOfLabel": "Nov 29, 2026",
    "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
    "license": "Free to use with citation",
    "url": "https://nsidc.org/data/g02135/versions/4",
    "daily90": [
-    [
-     "2026-08-31",
-     4.838
-    ],
     [
      "2026-09-01",
      4.733
@@ -18734,6 +18822,10 @@
     [
      "2026-11-28",
      9.536
+    ],
+    [
+     "2026-11-29",
+     9.678
     ]
    ],
    "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
@@ -18859,8 +18951,8 @@
     3
    ],
    "seriesLabel": "Final rules per month, last 12 months",
-   "asOf": "2026-11-29",
-   "asOfLabel": "Nov 29, 2026",
+   "asOf": "2026-11-30",
+   "asOfLabel": "Nov 30, 2026",
    "source": "Federal Register API, Bureau of Industry and Security",
    "license": "Public domain (US government work)",
    "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
@@ -18902,8 +18994,8 @@
     0,
     1,
     1,
-    0,
-    3,
+    2,
+    1,
     0,
     0,
     0,
@@ -18913,13 +19005,12 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     1,
     1
    ],
    "weeklyEntityList": [
-    0,
     0,
     0,
     0,
@@ -18970,6 +19061,7 @@
     0,
     0,
     0,
+    0,
     1
    ],
    "weeklyLabel": "Final rules per week, last 52 weeks",
@@ -18980,7 +19072,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-11-30T04:27:34+00:00",
+  "asOf": "2026-11-30T11:21:36+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19046,8 +19138,8 @@
    "cyber-digital-sovereignty": {
     "7": {
      "cur": 1,
-     "prev": 2,
-     "dir": "down",
+     "prev": 1,
+     "dir": "steady",
      "reliable": false
     },
     "30": {
@@ -19065,8 +19157,8 @@
    },
    "defense-technology": {
     "7": {
-     "cur": 4,
-     "prev": 10,
+     "cur": 3,
+     "prev": 11,
      "dir": "down",
      "reliable": false
     },
@@ -19125,8 +19217,8 @@
    },
    "geo": {
     "7": {
-     "cur": 19,
-     "prev": 26,
+     "cur": 17,
+     "prev": 23,
      "dir": "down",
      "reliable": false
     },
@@ -19225,8 +19317,8 @@
    },
    "trade-sanctions": {
     "7": {
-     "cur": 11,
-     "prev": 9,
+     "cur": 10,
+     "prev": 5,
      "dir": "up",
      "reliable": false
     },
@@ -19246,10 +19338,10 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-11-30T04:27:37+00:00",
+  "asOf": "2026-11-30T11:22:01+00:00",
   "counts": {
    "arctic": 18,
-   "ai": 27,
+   "ai": 28,
    "minerals": 24,
    "geo": 128,
    "ai-investment-infrastructure": 9,
