@@ -1,8 +1,93 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T13:26:12+00:00",
+ "generated": "2026-12-01T14:23:13+00:00",
  "items": [
+  {
+   "id": "eia-68545",
+   "published": "2026-12-01T15:00:00Z",
+   "kicker": "Critical Minerals · US Energy Information Administration",
+   "title": "Hawaii imports fuel to supplement its lone oil refinery",
+   "topics": [
+    "minerals",
+    "geo",
+    "strategic-supply-chains"
+   ],
+   "primary": "minerals",
+   "summary": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels…",
+   "body": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands.\n\nUS Energy Information Administration published this on Dec 1, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Energy Information Administration. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from US Energy Information Administration",
+    "Published Dec 1, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "US Energy Information Administration",
+     "date": "2026-12-01",
+     "title": "Hawaii imports fuel to supplement its lone oil refinery",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "US Energy Information Administration",
+   "primarySource": {
+    "name": "US Energy Information Administration",
+    "kind": "EIA Today in Energy",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Hawaii imports fuel to supplement its lone oil refinery",
+   "soWhat": {
+    "changed": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation…",
+    "who": "Miners, processors, offtakers and investors in critical-mineral supply chains",
+    "watch": "Follow-on measures or implementation details from US Energy Information Administration"
+   },
+   "photo": {
+    "src": "img/photos/geo-tanker.webp",
+    "credit": "Photo: Jernej Furman from Slovenia, CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Oil_tanker,_gas_tanker_in_the_high_sea_Refinery_Industry_cargo_ship_(52848038105).jpg",
+    "key": "geo-tanker"
+   },
+   "signal": {
+    "so_what": "Isolated grids and island economies carry shipping-disruption risk, a parallel for Arctic and northern communities.",
+    "n_sources": 1,
+    "signal_title": "Hawaii fuel security hinges on seaborne imports",
+    "crux": "EIA notes Hawaii has one oil refinery and limited in-state capacity, so it relies on maritime imports of crude and transport fuels.",
+    "importance": "Low",
+    "impact_score": 30,
+    "time_horizon": "Long term",
+    "affected_sectors": [
+     "Energy",
+     "Shipping",
+     "Utilities"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "6ac8edbd6722b5b4db1fbb06",
+     "doe-energy-department-announces-28-billion-loan-strengthen-grid",
+     "eia-68445"
+    ],
+    "watch_next": "Changes in Hawaii refinery runs or import sources in EIA data",
+    "confidence_score": 67,
+    "source_name": "US Energy Information Administration",
+    "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+    "published_date": "2026-12-01",
+    "key_number": null,
+    "primary_source": {
+     "name": "US Energy Information Administration",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
   {
    "id": "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
    "published": "2026-12-01T15:00:00Z",
@@ -19729,7 +19814,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T13:26:05+00:00",
+  "asOf": "2026-12-01T14:23:03+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19995,16 +20080,16 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T13:26:12+00:00",
+  "asOf": "2026-12-01T14:23:13+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
-   "minerals": 24,
-   "geo": 134,
+   "minerals": 25,
+   "geo": 135,
    "ai-investment-infrastructure": 9,
    "energy-power": 23,
    "trade-sanctions": 48,
-   "strategic-supply-chains": 16,
+   "strategic-supply-chains": 17,
    "defense-technology": 30,
    "semiconductors": 5,
    "economic-security": 3,
