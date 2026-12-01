@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T02:34:46+00:00",
+ "generated": "2026-12-01T03:28:07+00:00",
  "items": [
   {
    "id": "govuk-major-defence-investment-summit-brings-total-private-investm",
@@ -19339,7 +19339,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T02:34:43+00:00",
+  "asOf": "2026-12-01T03:28:05+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19605,7 +19605,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T02:34:46+00:00",
+  "asOf": "2026-12-01T03:28:07+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
