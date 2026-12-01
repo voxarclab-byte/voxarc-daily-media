@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T14:23:13+00:00",
+ "generated": "2026-12-01T15:18:32+00:00",
  "items": [
   {
    "id": "eia-68545",
@@ -13263,11 +13263,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.68M km²",
+    "value": "9.80M km²",
     "unit": "daily extent",
-    "change": "-1.86M km² vs the 1981–2010 average for the date",
+    "change": "-1.77M km² vs the 1981–2010 average for the date",
     "series": [
-     7.84,
      8.016,
      8.135,
      8.153,
@@ -13296,14 +13295,11 @@
      9.46,
      9.549,
      9.536,
-     9.678
+     9.678,
+     9.8
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-09-01",
-      4.733
-     ],
      [
       "2026-09-02",
       4.674
@@ -13659,11 +13655,15 @@
      [
       "2026-11-29",
       9.678
+     ],
+     [
+      "2026-11-30",
+      9.8
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -15157,11 +15157,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.68M km²",
+    "value": "9.80M km²",
     "unit": "daily extent",
-    "change": "-1.86M km² vs the 1981–2010 average for the date",
+    "change": "-1.77M km² vs the 1981–2010 average for the date",
     "series": [
-     7.84,
      8.016,
      8.135,
      8.153,
@@ -15190,14 +15189,11 @@
      9.46,
      9.549,
      9.536,
-     9.678
+     9.678,
+     9.8
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-09-01",
-      4.733
-     ],
      [
       "2026-09-02",
       4.674
@@ -15553,11 +15549,15 @@
      [
       "2026-11-29",
       9.678
+     ],
+     [
+      "2026-11-30",
+      9.8
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -16191,11 +16191,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.68M km²",
+    "value": "9.80M km²",
     "unit": "daily extent",
-    "change": "-1.86M km² vs the 1981–2010 average for the date",
+    "change": "-1.77M km² vs the 1981–2010 average for the date",
     "series": [
-     7.84,
      8.016,
      8.135,
      8.153,
@@ -16224,14 +16223,11 @@
      9.46,
      9.549,
      9.536,
-     9.678
+     9.678,
+     9.8
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-09-01",
-      4.733
-     ],
      [
       "2026-09-02",
       4.674
@@ -16587,11 +16583,15 @@
      [
       "2026-11-29",
       9.678
+     ],
+     [
+      "2026-11-30",
+      9.8
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -16941,11 +16941,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.68M km²",
+    "value": "9.80M km²",
     "unit": "daily extent",
-    "change": "-1.86M km² vs the 1981–2010 average for the date",
+    "change": "-1.77M km² vs the 1981–2010 average for the date",
     "series": [
-     7.84,
      8.016,
      8.135,
      8.153,
@@ -16974,14 +16973,11 @@
      9.46,
      9.549,
      9.536,
-     9.678
+     9.678,
+     9.8
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-09-01",
-      4.733
-     ],
      [
       "2026-09-02",
       4.674
@@ -17337,11 +17333,15 @@
      [
       "2026-11-29",
       9.678
+     ],
+     [
+      "2026-11-30",
+      9.8
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -17587,11 +17587,10 @@
     "id": "nsidc-ice",
     "kind": "level",
     "title": "Arctic sea-ice extent",
-    "value": "9.68M km²",
+    "value": "9.80M km²",
     "unit": "daily extent",
-    "change": "-1.86M km² vs the 1981–2010 average for the date",
+    "change": "-1.77M km² vs the 1981–2010 average for the date",
     "series": [
-     7.84,
      8.016,
      8.135,
      8.153,
@@ -17620,14 +17619,11 @@
      9.46,
      9.549,
      9.536,
-     9.678
+     9.678,
+     9.8
     ],
     "seriesLabel": "Daily, last 30 days",
     "daily90": [
-     [
-      "2026-09-01",
-      4.733
-     ],
      [
       "2026-09-02",
       4.674
@@ -17983,11 +17979,15 @@
      [
       "2026-11-29",
       9.678
+     ],
+     [
+      "2026-11-30",
+      9.8
      ]
     ],
     "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
-    "asOf": "2026-11-29",
-    "asOfLabel": "Nov 29, 2026",
+    "asOf": "2026-11-30",
+    "asOfLabel": "Nov 30, 2026",
     "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
     "license": "Free to use with citation",
     "url": "https://nsidc.org/data/g02135/versions/4"
@@ -19167,11 +19167,10 @@
    "id": "nsidc-ice",
    "kind": "level",
    "title": "Arctic sea-ice extent",
-   "value": "9.68M km²",
+   "value": "9.80M km²",
    "unit": "daily extent",
-   "change": "-1.86M km² vs the 1981–2010 average for the date",
+   "change": "-1.77M km² vs the 1981–2010 average for the date",
    "series": [
-    7.84,
     8.016,
     8.135,
     8.153,
@@ -19200,19 +19199,16 @@
     9.46,
     9.549,
     9.536,
-    9.678
+    9.678,
+    9.8
    ],
    "seriesLabel": "Daily, last 30 days",
-   "asOf": "2026-11-29",
-   "asOfLabel": "Nov 29, 2026",
+   "asOf": "2026-11-30",
+   "asOfLabel": "Nov 30, 2026",
    "source": "NSIDC Sea Ice Index, Version 4 (NOAA@NSIDC)",
    "license": "Free to use with citation",
    "url": "https://nsidc.org/data/g02135/versions/4",
    "daily90": [
-    [
-     "2026-09-01",
-     4.733
-    ],
     [
      "2026-09-02",
      4.674
@@ -19568,6 +19564,10 @@
     [
      "2026-11-29",
      9.678
+    ],
+    [
+     "2026-11-30",
+     9.8
     ]
    ],
    "daily90Label": "Daily, last 90 days (gaps are missing NSIDC days, not filled)",
@@ -19814,14 +19814,14 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T14:23:03+00:00",
+  "asOf": "2026-12-01T15:18:25+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
     "7": {
-     "cur": 4,
+     "cur": 3,
      "prev": 4,
-     "dir": "steady",
+     "dir": "down",
      "reliable": false
     },
     "30": {
@@ -19900,18 +19900,18 @@
    "defense-technology": {
     "7": {
      "cur": 3,
-     "prev": 10,
+     "prev": 9,
      "dir": "down",
      "reliable": false
     },
     "30": {
-     "cur": 21,
+     "cur": 23,
      "prev": 6,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 27,
+     "cur": 29,
      "prev": 1,
      "dir": "up",
      "reliable": false
@@ -19939,7 +19939,7 @@
    },
    "energy-power": {
     "7": {
-     "cur": 4,
+     "cur": 3,
      "prev": 2,
      "dir": "up",
      "reliable": false
@@ -19959,19 +19959,19 @@
    },
    "geo": {
     "7": {
-     "cur": 17,
-     "prev": 25,
+     "cur": 16,
+     "prev": 23,
      "dir": "down",
      "reliable": false
     },
     "30": {
-     "cur": 89,
+     "cur": 92,
      "prev": 36,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 125,
+     "cur": 128,
      "prev": 3,
      "dir": "up",
      "reliable": false
@@ -19979,19 +19979,19 @@
    },
    "minerals": {
     "7": {
-     "cur": 3,
+     "cur": 4,
      "prev": 0,
      "dir": "up",
      "reliable": false
     },
     "30": {
-     "cur": 7,
+     "cur": 8,
      "prev": 16,
      "dir": "down",
      "reliable": false
     },
     "90": {
-     "cur": 23,
+     "cur": 24,
      "prev": 0,
      "dir": "up",
      "reliable": false
@@ -20039,19 +20039,19 @@
    },
    "strategic-supply-chains": {
     "7": {
-     "cur": 4,
-     "prev": 3,
+     "cur": 5,
+     "prev": 1,
      "dir": "up",
      "reliable": false
     },
     "30": {
-     "cur": 9,
+     "cur": 10,
      "prev": 6,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 15,
+     "cur": 16,
      "prev": 0,
      "dir": "up",
      "reliable": false
@@ -20059,19 +20059,19 @@
    },
    "trade-sanctions": {
     "7": {
-     "cur": 7,
+     "cur": 8,
      "prev": 9,
-     "dir": "down",
+     "dir": "steady",
      "reliable": false
     },
     "30": {
-     "cur": 36,
+     "cur": 37,
      "prev": 6,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 42,
+     "cur": 43,
      "prev": 0,
      "dir": "up",
      "reliable": false
@@ -20080,7 +20080,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T14:23:13+00:00",
+  "asOf": "2026-12-01T15:18:32+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
