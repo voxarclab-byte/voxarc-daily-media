@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T11:19:17+00:00",
+ "generated": "2026-12-01T12:23:49+00:00",
  "items": [
   {
    "id": "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
@@ -422,7 +422,7 @@
      "publisher": "EUR-Lex (Official Journal of the EU)",
      "date": "2026-12-01",
      "title": "Council Decision (CFSP) 2026/2661 of 30 November 2026 in support of the International Partnership for Nuclear Disarmament Verification (IPNDV)",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602661",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2661",
      "kind": "official"
     }
    ],
@@ -474,12 +474,12 @@
     "watch_next": "Implementation details and funded IPNDV activities under the decision",
     "confidence_score": 67,
     "source_name": "EUR-Lex (Official Journal of the EU)",
-    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602661",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2661",
     "published_date": "2026-12-01",
     "key_number": null,
     "primary_source": {
      "name": "EUR-Lex (Official Journal of the EU)",
-     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602661",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2661",
      "kind": "official journal"
     },
     "reported_by": null
@@ -19729,7 +19729,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T11:18:58+00:00",
+  "asOf": "2026-12-01T12:23:41+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19874,19 +19874,19 @@
    },
    "geo": {
     "7": {
-     "cur": 16,
+     "cur": 17,
      "prev": 25,
      "dir": "down",
      "reliable": false
     },
     "30": {
-     "cur": 88,
+     "cur": 89,
      "prev": 36,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 124,
+     "cur": 125,
      "prev": 3,
      "dir": "up",
      "reliable": false
@@ -19954,19 +19954,19 @@
    },
    "strategic-supply-chains": {
     "7": {
-     "cur": 3,
+     "cur": 4,
      "prev": 3,
-     "dir": "steady",
+     "dir": "up",
      "reliable": false
     },
     "30": {
-     "cur": 8,
+     "cur": 9,
      "prev": 6,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 14,
+     "cur": 15,
      "prev": 0,
      "dir": "up",
      "reliable": false
@@ -19995,7 +19995,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T11:19:17+00:00",
+  "asOf": "2026-12-01T12:23:49+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
