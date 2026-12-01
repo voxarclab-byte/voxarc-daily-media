@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T01:29:14+00:00",
+ "generated": "2026-12-01T02:26:17+00:00",
  "items": [
   {
    "id": "govuk-major-defence-investment-summit-brings-total-private-investm",
@@ -90,6 +90,91 @@
      "name": "UK Ministry of Defence",
      "url": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
      "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "eu-32026d2661",
+   "published": "2026-12-01T09:00:00Z",
+   "kicker": "Geoeconomics · EU Official Journal",
+   "title": "Council Decision (CFSP) 2026/2661: In support of the International Partnership for Nuclear Disarmament…",
+   "topics": [
+    "geo",
+    "energy-power"
+   ],
+   "primary": "geo",
+   "summary": "Council Decision (CFSP) 2026/2661 of 30 November 2026 in support of the International Partnership for Nuclear Disarmament Verification (IPNDV)",
+   "body": "Council Decision (CFSP) 2026/2661 of 30 November 2026 in support of the International Partnership for Nuclear Disarmament Verification (IPNDV).\n\nPublished in the Official Journal of the European Union, L series, on Dec 1, 2026. CELEX number 32026D2661. Act type: Council Decision.\n\nWhy it matters: Publication in the Official Journal is what makes an EU act law. Read the act on EUR-Lex for its scope, the annexes it changes and the date it applies from.",
+   "stat": null,
+   "keyPoints": [
+    "Council Decision (CFSP) 2026/2661",
+    "Published Dec 1, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "EUR-Lex (Official Journal of the EU)",
+     "date": "2026-12-01",
+     "title": "Council Decision (CFSP) 2026/2661 of 30 November 2026 in support of the International Partnership for Nuclear Disarmament Verification (IPNDV)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602661",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "EUR-Lex",
+   "primarySource": {
+    "name": "EUR-Lex",
+    "kind": "Official Journal of the European Union",
+    "terms": "© European Union, https://eur-lex.europa.eu (reuse under Decision 2011/833/EU)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Council Decision (CFSP) 2026/2661: In support of the International Partnership for Nuclear Disarmament…",
+   "soWhat": {
+    "changed": "The EU published Council Decision (CFSP) 2026/2661 in the Official Journal on Dec 1, 2026…",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "The date it applies from, set in the act's final article on EUR-Lex"
+   },
+   "photo": {
+    "src": "img/photos/geo-eu.webp",
+    "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "key": "geo-eu"
+   },
+   "signal": {
+    "so_what": "Signals continued EU backing for arms control verification work; relevant to defence, nuclear and security research bodies tracking EU CFSP funding.",
+    "n_sources": 1,
+    "signal_title": "EU funds nuclear disarmament verification partnership",
+    "crux": "The EU Council adopted CFSP Decision 2026/2661 on Nov 30, 2026 to support the International Partnership for Nuclear Disarmament Verification (IPNDV).",
+    "importance": "Low",
+    "impact_score": 34,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Defence and security",
+     "Nuclear",
+     "Research"
+    ],
+    "affected_regions": [
+     "EU",
+     "Global"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "govuk-major-8-billion-investment-to-upgrade-uk-nuclear-submarine-a",
+     "6ac8edbd6722b5b4db1fbb06",
+     "6ac8edbd6722b5b4db1fbb12"
+    ],
+    "watch_next": "Implementation details and funded IPNDV activities under the decision",
+    "confidence_score": 67,
+    "source_name": "EUR-Lex (Official Journal of the EU)",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602661",
+    "published_date": "2026-12-01",
+    "key_number": null,
+    "primary_source": {
+     "name": "EUR-Lex (Official Journal of the EU)",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602661",
+     "kind": "official journal"
     },
     "reported_by": null
    }
@@ -799,8 +884,8 @@
     "opportunity_level": "Medium",
     "related_signals": [
      "govuk-uk-growth-and-security-boosted-as-royal-navy-agrees-export-d",
-     "ustr-ustr-makes-determinations-and-proposes-actions-14-section-30",
-     "govuk-grants-up-to-45-million-boost-uk-growth-as-ministry-of-defen"
+     "eu-32026d2661",
+     "ustr-ustr-makes-determinations-and-proposes-actions-14-section-30"
     ],
     "watch_next": "Contract partners, delivery milestones and any change in UK submarine presence in the North Atlantic and Arctic",
     "confidence_score": 67,
@@ -19254,7 +19339,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T01:29:11+00:00",
+  "asOf": "2026-12-01T02:26:05+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19520,14 +19605,14 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T01:29:14+00:00",
+  "asOf": "2026-12-01T02:26:17+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
    "minerals": 24,
-   "geo": 130,
+   "geo": 131,
    "ai-investment-infrastructure": 9,
-   "energy-power": 21,
+   "energy-power": 22,
    "trade-sanctions": 47,
    "strategic-supply-chains": 15,
    "defense-technology": 29,
