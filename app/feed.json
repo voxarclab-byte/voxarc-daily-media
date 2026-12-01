@@ -1,7 +1,7 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T12:23:49+00:00",
+ "generated": "2026-12-01T13:26:12+00:00",
  "items": [
   {
    "id": "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
@@ -19729,7 +19729,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T12:23:41+00:00",
+  "asOf": "2026-12-01T13:26:05+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19995,7 +19995,7 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T12:23:49+00:00",
+  "asOf": "2026-12-01T13:26:12+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
