@@ -1,8 +1,94 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T04:21:25+00:00",
+ "generated": "2026-12-01T11:19:17+00:00",
  "items": [
+  {
+   "id": "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
+   "published": "2026-12-01T15:00:00Z",
+   "kicker": "Geoeconomics · Global Affairs Canada",
+   "title": "Minister Anand announces new sanctions targeting Russia’s missile program",
+   "topics": [
+    "geo",
+    "trade-sanctions",
+    "defense-technology"
+   ],
+   "primary": "geo",
+   "summary": "The Honourable Anita Anand, Minister of Foreign Affairs, today announced additional sanctions against Russia under the Special Economic Measures (Russia) Regulations. The announcement was made on the margins of the NATO Foreign Ministers’ Meeting in Brussels…",
+   "body": "The Honourable Anita Anand, Minister of Foreign Affairs, today announced additional sanctions against Russia under the Special Economic Measures (Russia) Regulations. The announcement was made on the margins of the NATO Foreign Ministers’ Meeting in Brussels, Belgium.\n\nGlobal Affairs Canada published this news release on Dec 1, 2026. The text above is the release's lead paragraph; the full release is on canada.ca.\n\nWhy it matters: This is the Government of Canada's own announcement. Read the release for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "News release from Global Affairs Canada"
+   ],
+   "sources": [
+    {
+     "publisher": "Global Affairs Canada",
+     "date": "2026-12-01",
+     "title": "Minister Anand announces new sanctions targeting Russia’s missile program",
+     "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "Government of Canada",
+   "primarySource": {
+    "name": "Global Affairs Canada",
+    "kind": "Government of Canada news release",
+    "terms": "Lead paragraph with attribution and link (canada.ca terms)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Minister Anand announces new sanctions targeting Russia’s missile program",
+   "soWhat": {
+    "changed": "The Honourable Anita Anand, Minister of Foreign Affairs, today announced additional sanctions against Russia under the Special Economic Measures…",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on regulations, orders or funding details from Global Affairs Canada"
+   },
+   "photo": {
+    "src": "img/photos/geo-eu.webp",
+    "credit": "Photo: Trougnouf (Benoit Brummer), CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg",
+    "key": "geo-eu"
+   },
+   "signal": {
+    "so_what": "Canadian exporters, banks and defence suppliers must rescreen counterparties linked to Russian missile supply chains.",
+    "n_sources": 1,
+    "signal_title": "Canada widens Russia sanctions to target its missile program",
+    "crux": "Global Affairs Canada added sanctions under the Special Economic Measures (Russia) Regulations aimed at Russia's missile program, announced at the NATO Foreign Ministers' Meeting.",
+    "importance": "Medium",
+    "impact_score": 52,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "Defence",
+     "Compliance",
+     "Financial services"
+    ],
+    "affected_regions": [
+     "Canada",
+     "Russia",
+     "Europe"
+    ],
+    "risk_level": "High",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "gc-minister-anand-announces-additional-sanctions-to-reduce-russ",
+     "ecpress-statement-26-2563",
+     "gc-minister-anand-announces-reimposition-of-sanctions-against-i"
+    ],
+    "watch_next": "Listed entities in the regulations and whether allies align at NATO",
+    "confidence_score": 67,
+    "source_name": "Global Affairs Canada",
+    "source_url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
+    "published_date": "2026-12-01",
+    "key_number": null,
+    "primary_source": {
+     "name": "Global Affairs Canada",
+     "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-new-sanctions-targeting-russias-missile-program.html",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
   {
    "id": "govuk-major-defence-investment-summit-brings-total-private-investm",
    "published": "2026-12-01T15:00:00Z",
@@ -95,6 +181,226 @@
    }
   },
   {
+   "id": "fr-2026-24367",
+   "published": "2026-12-01T12:00:00Z",
+   "kicker": "Geoeconomics · Federal Register",
+   "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+   "topics": [
+    "geo",
+    "strategic-supply-chains"
+   ],
+   "primary": "geo",
+   "summary": "Pursuant to Executive Order (E.O.) 13873 (Securing the Information and Communications Technology and Services Supply Chain) and the Securing the Information and Communications Technology and Services Supply Chain Rule…",
+   "body": "Pursuant to Executive Order (E.O.) 13873 (Securing the Information and Communications Technology and Services Supply Chain) and the Securing the Information and Communications Technology and Services Supply Chain Rule, the U.S. Department of Commerce's Office of Information and Communications Technology and Services (OICTS), within the Bureau of Industry and Security (BIS), issued a Final Determination regarding information and communications technology and services (ICTS) transactions involving RETN US LLC (together with all affiliates, subsidiaries, and parent companies, \"RETN\").\n\nDocument type: Notice. Agency: Commerce, Industry and Security Bureau.\n\nWhy it matters: This is the official text. Check the Federal Register notice for the exact scope, definitions and how to comment.",
+   "stat": null,
+   "keyPoints": [
+    "Notice from Industry and Security Bureau"
+   ],
+   "sources": [
+    {
+     "publisher": "Federal Register",
+     "date": "2026-12-01",
+     "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+     "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "Federal Register",
+   "primarySource": {
+    "name": "Federal Register",
+    "kind": "Official US government publication",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+   "soWhat": {
+    "changed": "The Commerce Department's Bureau of Industry and Security (BIS) published a notice: Final Determination: Case No. ICTS-2025-006, RETN US LLC",
+    "who": "Pursuant to Executive Order (E.O.) 13873 (Securing the Information and Communications Technology and Services Supply Chain) and the Securing the Information…",
+    "watch": "Watch for the final rule or implementing guidance from Industry and Security Bureau"
+   },
+   "dataCard": {
+    "id": "bis-rules",
+    "kind": "count",
+    "title": "US export-control rules (BIS)",
+    "value": "15",
+    "unit": "final rules in 2026 so far",
+    "change": "15 in the last 12 months",
+    "series": [
+     2,
+     1,
+     0,
+     1,
+     0,
+     0,
+     2,
+     5,
+     1,
+     0,
+     3,
+     0
+    ],
+    "seriesLabel": "Final rules per month, last 12 months",
+    "weekly": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     2,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "weeklyEntityList": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "weeklyLabel": "Final rules per week, last 52 weeks",
+    "asOf": "2026-12-01",
+    "asOfLabel": "Dec 1, 2026",
+    "source": "Federal Register API, Bureau of Industry and Security",
+    "license": "Public domain (US government work)",
+    "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
+   },
+   "photo": {
+    "src": "img/photos/ai-chip.webp",
+    "credit": "Photo: Steve Jurvetson from Menlo Park, USA, CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Wafer_of_the_Latest_D-Wave_Quantum_Computers_(39188583425).jpg",
+    "key": "ai-chip"
+   },
+   "signal": {
+    "so_what": "Shows Washington using ICTS reviews against network infrastructure providers; carriers and data centre operators should check exposure to named firms.",
+    "n_sources": 1,
+    "signal_title": "US closes ICTS supply chain case on network operator RETN",
+    "crux": "Commerce's Bureau of Industry and Security issued a final determination in ICTS case 2025-006 on RETN US LLC under E.O. 13873.",
+    "importance": "Medium",
+    "impact_score": 47,
+    "time_horizon": "Near term",
+    "affected_sectors": [
+     "Telecommunications",
+     "Data centres",
+     "Compliance"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "6adfaa09c6ab4e86516a9cb3",
+     "doe-energy-department-announces-over-230-million-funding-opportu",
+     "fr-2026-23529"
+    ],
+    "watch_next": "Terms of the determination and any further ICTS cases against network operators",
+    "confidence_score": 67,
+    "source_name": "Federal Register",
+    "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+    "published_date": "2026-12-01",
+    "key_number": null,
+    "primary_source": {
+     "name": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
+     "kind": "official journal"
+    },
+    "reported_by": null
+   }
+  },
+  {
    "id": "eu-32026d2661",
    "published": "2026-12-01T09:00:00Z",
    "kicker": "Geoeconomics · EU Official Journal",
@@ -175,6 +481,181 @@
      "name": "EUR-Lex (Official Journal of the EU)",
      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602661",
      "kind": "official journal"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "govuk-how-we-protected-the-uk-and-space-in-october-2026",
+   "published": "2026-11-30T15:00:00Z",
+   "kicker": "Geoeconomics · UK Ministry of Defence",
+   "title": "How we protected the UK and space in October 2026",
+   "topics": [
+    "geo",
+    "space-satellites"
+   ],
+   "primary": "geo",
+   "summary": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
+   "body": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.\n\nUK Ministry of Defence published this on Nov 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Ministry of Defence. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from UK Ministry of Defence",
+    "Published Nov 30, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Ministry of Defence",
+     "date": "2026-11-30",
+     "title": "How we protected the UK and space in October 2026",
+     "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "UK Ministry of Defence",
+   "primarySource": {
+    "name": "UK Ministry of Defence",
+    "kind": "GOV.UK news or communication",
+    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
+   },
+   "deadlines": [],
+   "titleMarkup": "How we protected the UK and space in October 2026",
+   "soWhat": {
+    "changed": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from UK Ministry of Defence"
+   },
+   "photo": {
+    "src": "img/photos/geo-capitol.webp",
+    "credit": "Photo: Diliff, CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
+    "key": "geo-capitol"
+   },
+   "signal": {
+    "so_what": "Satellite operators and insurers face a steadily denser orbit, which strengthens the case for space domain awareness and debris rules.",
+    "n_sources": 1,
+    "signal_title": "UK space tracking shows orbit crowding keeps climbing",
+    "crux": "UK National Space Operations Centre October report: tracked in-orbit objects rose by a net 201 to 35,463, collision risks to UK-licensed satellites rose 13% on September, 59 objects re-entered, and no new break-ups.",
+    "importance": "Low",
+    "impact_score": 34,
+    "time_horizon": "Long term",
+    "affected_sectors": [
+     "Space",
+     "Defence",
+     "Telecommunications",
+     "Insurance"
+    ],
+    "affected_regions": [
+     "United Kingdom",
+     "Global"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "Low",
+    "related_signals": [
+     "6ad66e84a07c63635f98860f",
+     "gc-government-of-canada-launches-consultations-on-a-new-canadia",
+     "gc-minister-mcguinty-announces-strategic-advancements-for-canad"
+    ],
+    "watch_next": "November NSpOC report and any UK licensing or debris mitigation changes",
+    "confidence_score": 67,
+    "source_name": "UK Ministry of Defence",
+    "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+    "published_date": "2026-11-30",
+    "key_number": {
+     "value": "13%",
+     "unit": "",
+     "label": "on September",
+     "kind": "percent"
+    },
+    "primary_source": {
+     "name": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "doe-energy-secretary-prevents-shutdown-coal-fired-power-generati",
+   "published": "2026-11-30T15:00:00Z",
+   "kicker": "Geoeconomics · US Department of Energy",
+   "title": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida",
+   "topics": [
+    "geo",
+    "energy-power"
+   ],
+   "primary": "geo",
+   "summary": "Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts.",
+   "body": "Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts.\n\nUS Department of Energy published this on Nov 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from US Department of Energy. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from US Department of Energy",
+    "Published Nov 30, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "US Department of Energy",
+     "date": "2026-11-30",
+     "title": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida",
+     "url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "US Department of Energy",
+   "primarySource": {
+    "name": "US Department of Energy",
+    "kind": "Department of Energy news release",
+    "terms": "Public domain (US government work)"
+   },
+   "deadlines": [],
+   "titleMarkup": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida",
+   "soWhat": {
+    "changed": "Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts.",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on measures or implementation details from US Department of Energy"
+   },
+   "photo": {
+    "src": "img/photos/grid-power.webp",
+    "credit": "Photo: Foto3821, CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower2.jpg",
+    "key": "grid-power"
+   },
+   "signal": {
+    "so_what": "Signals federal willingness to override retirements as power demand rises, relevant to data centre siting and utility planning.",
+    "n_sources": 1,
+    "signal_title": "DOE emergency order keeps Florida coal power online for grid reliability",
+    "crux": "The Energy Secretary issued an emergency order preventing the shutdown of coal-fired generation in Florida, citing blackout risk and cost.",
+    "importance": "Medium",
+    "impact_score": 45,
+    "time_horizon": "Near term",
+    "affected_sectors": [
+     "Utilities",
+     "Energy",
+     "Data centres"
+    ],
+    "affected_regions": [
+     "United States"
+    ],
+    "risk_level": "Medium",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "doe-energy-department-announces-over-230-million-funding-opportu",
+     "doe-energy-department-announces-28-billion-loan-strengthen-grid",
+     "eia-68445"
+    ],
+    "watch_next": "Order duration, renewals and similar orders in other states",
+    "confidence_score": 67,
+    "source_name": "US Department of Energy",
+    "source_url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+    "published_date": "2026-11-30",
+    "key_number": null,
+    "primary_source": {
+     "name": "US Department of Energy",
+     "url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+     "kind": "government or agency"
     },
     "reported_by": null
    }
@@ -266,97 +747,6 @@
     "primary_source": {
      "name": "European Commission",
      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
-   "id": "govuk-how-we-protected-the-uk-and-space-in-october-2026",
-   "published": "2026-11-30T15:00:00Z",
-   "kicker": "Geoeconomics · UK Ministry of Defence",
-   "title": "How we protected the UK and space in October 2026",
-   "topics": [
-    "geo",
-    "space-satellites"
-   ],
-   "primary": "geo",
-   "summary": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
-   "body": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.\n\nUK Ministry of Defence published this on Nov 30, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Ministry of Defence. Read the source for the measure, who it applies to and when it takes effect.",
-   "stat": null,
-   "keyPoints": [
-    "Official publication from UK Ministry of Defence",
-    "Published Nov 30, 2026"
-   ],
-   "sources": [
-    {
-     "publisher": "UK Ministry of Defence",
-     "date": "2026-11-30",
-     "title": "How we protected the UK and space in October 2026",
-     "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "UK Ministry of Defence",
-   "primarySource": {
-    "name": "UK Ministry of Defence",
-    "kind": "GOV.UK news or communication",
-    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
-   },
-   "deadlines": [],
-   "titleMarkup": "How we protected the UK and space in October 2026",
-   "soWhat": {
-    "changed": "This report was issued in November 2026 and covers the time period 1 October 2026 to 31 October 2026 inclusive.",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on measures or implementation details from UK Ministry of Defence"
-   },
-   "photo": {
-    "src": "img/photos/geo-capitol.webp",
-    "credit": "Photo: Diliff, CC BY 2.5",
-    "url": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg",
-    "key": "geo-capitol"
-   },
-   "signal": {
-    "so_what": "Satellite operators and insurers face a steadily denser orbit, which strengthens the case for space domain awareness and debris rules.",
-    "n_sources": 1,
-    "signal_title": "UK space tracking shows orbit crowding keeps climbing",
-    "crux": "UK National Space Operations Centre October report: tracked in-orbit objects rose by a net 201 to 35,463, collision risks to UK-licensed satellites rose 13% on September, 59 objects re-entered, and no new break-ups.",
-    "importance": "Low",
-    "impact_score": 34,
-    "time_horizon": "Long term",
-    "affected_sectors": [
-     "Space",
-     "Defence",
-     "Telecommunications",
-     "Insurance"
-    ],
-    "affected_regions": [
-     "United Kingdom",
-     "Global"
-    ],
-    "risk_level": "Medium",
-    "opportunity_level": "Low",
-    "related_signals": [
-     "6ad66e84a07c63635f98860f",
-     "gc-government-of-canada-launches-consultations-on-a-new-canadia",
-     "gc-minister-mcguinty-announces-strategic-advancements-for-canad"
-    ],
-    "watch_next": "November NSpOC report and any UK licensing or debris mitigation changes",
-    "confidence_score": 67,
-    "source_name": "UK Ministry of Defence",
-    "source_url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
-    "published_date": "2026-11-30",
-    "key_number": {
-     "value": "13%",
-     "unit": "",
-     "label": "on September",
-     "kind": "percent"
-    },
-    "primary_source": {
-     "name": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-october-2026",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -1421,9 +1811,8 @@
     "title": "US export-control rules (BIS)",
     "value": "15",
     "unit": "final rules in 2026 so far",
-    "change": "16 in the last 12 months",
+    "change": "15 in the last 12 months",
     "series": [
-     1,
      2,
      1,
      0,
@@ -1434,7 +1823,8 @@
      5,
      1,
      0,
-     3
+     3,
+     0
     ],
     "seriesLabel": "Final rules per month, last 12 months",
     "weekly": [
@@ -1469,8 +1859,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      1,
      0,
      1,
@@ -1546,8 +1936,8 @@
      1
     ],
     "weeklyLabel": "Final rules per week, last 52 weeks",
-    "asOf": "2026-11-30",
-    "asOfLabel": "Nov 30, 2026",
+    "asOf": "2026-12-01",
+    "asOfLabel": "Dec 1, 2026",
     "source": "Federal Register API, Bureau of Industry and Security",
     "license": "Public domain (US government work)",
     "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
@@ -2198,8 +2588,8 @@
     "opportunity_level": "Low",
     "related_signals": [
      "fr-2026-23196",
-     "eu-32026r2574",
-     "ecpress-ip-26-2521"
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
+     "eu-32026r2574"
     ],
     "watch_next": "Package contents and listings once published, and Council adoption, which needs all member states",
     "confidence_score": 67,
@@ -2818,8 +3208,8 @@
     "opportunity_level": "High",
     "related_signals": [
      "govuk-major-defence-investment-summit-brings-total-private-investm",
-     "govuk-uk-reaches-for-stars-with-nato-space-launch-plan",
-     "gc-minister-mcguinty-announces-new-military-aid-to-ukraine-at-u"
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
+     "govuk-uk-reaches-for-stars-with-nato-space-launch-plan"
     ],
     "watch_next": "Details from National Defence on Canada's commitment and first NIF investments involving Canadian firms",
     "confidence_score": 67,
@@ -2922,103 +3312,6 @@
    }
   },
   {
-   "id": "gc-the-government-of-canada-together-with-the-province-of-ontar",
-   "published": "2026-11-20T15:00:00Z",
-   "kicker": "Geoeconomics · Transport Canada",
-   "title": "The Government of Canada, together with the Province of Ontario…",
-   "topics": [
-    "geo",
-    "strategic-supply-chains"
-   ],
-   "primary": "geo",
-   "summary": "On Nov 20, 2026, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, announced an investment of up to $125 million through the Trade Diversification Corridors Fund to support the development of the Port…",
-   "body": "On Nov 20, 2026, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, announced an investment of up to $125 million through the Trade Diversification Corridors Fund to support the development of the Port of Sault Ste. Marie, led by the Hamilton-Oshawa Port Authority. This investment will fund a series of improvements to unlock the Port's potential as a key transportation and trade hub, increasing its cargo-handling capacity to more than 3.5 million metric tonnes annually by 2031, a three-fold increase over current volumes. The project is expected to create 2,150 direct and 2,600 indirect jobs while strengthening supply chains and supporting economic growth across Northern Ontario and beyond.\n\nTransport Canada published this news release on Nov 20, 2026. The text above is the release's lead paragraph; the full release is on canada.ca.\n\nWhy it matters: This is the Government of Canada's own announcement. Read the release for the measure, who it applies to and when it takes effect.",
-   "stat": {
-    "value": "$125 million",
-    "label": "announced by Transport Canada (Nov 20, 2026)"
-   },
-   "keyPoints": [
-    "News release from Transport Canada",
-    "up to $125 million announced"
-   ],
-   "sources": [
-    {
-     "publisher": "Transport Canada",
-     "date": "2026-11-20",
-     "title": "The Government of Canada, together with the Province of Ontario, invests in strengthening trade capacity and supply chain resilience through the Port of Sault Ste. Marie",
-     "url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
-     "kind": "official"
-    }
-   ],
-   "image": null,
-   "readMinutes": 1,
-   "origin": "Government of Canada",
-   "primarySource": {
-    "name": "Transport Canada",
-    "kind": "Government of Canada news release",
-    "terms": "Lead paragraph with attribution and link (canada.ca terms)"
-   },
-   "deadlines": [],
-   "titleMarkup": "The Government of Canada, together with the Province of Ontario…",
-   "soWhat": {
-    "changed": "On Nov 20, 2026, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons…",
-    "who": "Exporters, importers and investors exposed to trade and security policy",
-    "watch": "Follow-on regulations, orders or funding details from Transport Canada"
-   },
-   "photo": {
-    "src": "img/photos/geo-port.webp",
-    "credit": "Photo: biofriendly, CC BY 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Container_ship_being_loaded_in_Long_Beach_container_port.jpg",
-    "key": "geo-port"
-   },
-   "signal": {
-    "so_what": "Miners and manufactured-goods exporters in Northern Ontario gain a Great Lakes-Seaway route to Europe and other markets, part of Ottawa and Ontario's push to cut reliance on the US.",
-    "n_sources": 1,
-    "signal_title": "Ottawa funds a Northern Ontario port to move critical minerals off US-dependent routes",
-    "crux": "Canada committed up to $125M from the Trade Diversification Corridors Fund for a new multi-user port at Sault Ste. Marie, targeting over 3.5 million tonnes of annual cargo capacity by 2031.",
-    "importance": "Medium",
-    "impact_score": 52,
-    "time_horizon": "Long term",
-    "affected_sectors": [
-     "Critical minerals and mining",
-     "Ports and marine shipping",
-     "Rail and logistics",
-     "Steel and manufacturing",
-     "Agriculture and forestry"
-    ],
-    "affected_regions": [
-     "Canada",
-     "Ontario",
-     "Great Lakes",
-     "Europe"
-    ],
-    "risk_level": "Low",
-    "opportunity_level": "Medium",
-    "related_signals": [
-     "gc-roberts-bank-terminal-2-listed-as-a-project-of-national-inte",
-     "ecpress-mex-26-2595",
-     "gc-canada-and-japan-reaffirm-commitment-to-strengthening-batter"
-    ],
-    "watch_next": "Construction timeline for the berths and rail transload yard, tenant and shipper commitments, and further Trade Diversification Corridors Fund awards.",
-    "confidence_score": 72,
-    "source_name": "Transport Canada",
-    "source_url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
-    "published_date": "2026-11-20",
-    "key_number": {
-     "value": "$125M",
-     "unit": "",
-     "label": "from the Trade Diversification Corridors Fund",
-     "kind": "money"
-    },
-    "primary_source": {
-     "name": "Transport Canada",
-     "url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
-     "kind": "government or agency"
-    },
-    "reported_by": null
-   }
-  },
-  {
    "id": "govuk-grants-up-to-45-million-boost-uk-growth-as-ministry-of-defen",
    "published": "2026-11-20T15:00:00Z",
    "kicker": "Geoeconomics · UK Ministry of Defence",
@@ -3105,6 +3398,103 @@
     "primary_source": {
      "name": "UK Ministry of Defence",
      "url": "https://www.gov.uk/government/news/grants-up-to-45-million-boost-uk-growth-as-ministry-of-defence-funds-national-munitions-production",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
+  {
+   "id": "gc-the-government-of-canada-together-with-the-province-of-ontar",
+   "published": "2026-11-20T15:00:00Z",
+   "kicker": "Geoeconomics · Transport Canada",
+   "title": "The Government of Canada, together with the Province of Ontario…",
+   "topics": [
+    "geo",
+    "strategic-supply-chains"
+   ],
+   "primary": "geo",
+   "summary": "On Nov 20, 2026, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, announced an investment of up to $125 million through the Trade Diversification Corridors Fund to support the development of the Port…",
+   "body": "On Nov 20, 2026, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons, announced an investment of up to $125 million through the Trade Diversification Corridors Fund to support the development of the Port of Sault Ste. Marie, led by the Hamilton-Oshawa Port Authority. This investment will fund a series of improvements to unlock the Port's potential as a key transportation and trade hub, increasing its cargo-handling capacity to more than 3.5 million metric tonnes annually by 2031, a three-fold increase over current volumes. The project is expected to create 2,150 direct and 2,600 indirect jobs while strengthening supply chains and supporting economic growth across Northern Ontario and beyond.\n\nTransport Canada published this news release on Nov 20, 2026. The text above is the release's lead paragraph; the full release is on canada.ca.\n\nWhy it matters: This is the Government of Canada's own announcement. Read the release for the measure, who it applies to and when it takes effect.",
+   "stat": {
+    "value": "$125 million",
+    "label": "announced by Transport Canada (Nov 20, 2026)"
+   },
+   "keyPoints": [
+    "News release from Transport Canada",
+    "up to $125 million announced"
+   ],
+   "sources": [
+    {
+     "publisher": "Transport Canada",
+     "date": "2026-11-20",
+     "title": "The Government of Canada, together with the Province of Ontario, invests in strengthening trade capacity and supply chain resilience through the Port of Sault Ste. Marie",
+     "url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "Government of Canada",
+   "primarySource": {
+    "name": "Transport Canada",
+    "kind": "Government of Canada news release",
+    "terms": "Lead paragraph with attribution and link (canada.ca terms)"
+   },
+   "deadlines": [],
+   "titleMarkup": "The Government of Canada, together with the Province of Ontario…",
+   "soWhat": {
+    "changed": "On Nov 20, 2026, the Honourable Steven MacKinnon, Minister of Transport and Leader of the Government in the House of Commons…",
+    "who": "Exporters, importers and investors exposed to trade and security policy",
+    "watch": "Follow-on regulations, orders or funding details from Transport Canada"
+   },
+   "photo": {
+    "src": "img/photos/geo-port.webp",
+    "credit": "Photo: biofriendly, CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Container_ship_being_loaded_in_Long_Beach_container_port.jpg",
+    "key": "geo-port"
+   },
+   "signal": {
+    "so_what": "Miners and manufactured-goods exporters in Northern Ontario gain a Great Lakes-Seaway route to Europe and other markets, part of Ottawa and Ontario's push to cut reliance on the US.",
+    "n_sources": 1,
+    "signal_title": "Ottawa funds a Northern Ontario port to move critical minerals off US-dependent routes",
+    "crux": "Canada committed up to $125M from the Trade Diversification Corridors Fund for a new multi-user port at Sault Ste. Marie, targeting over 3.5 million tonnes of annual cargo capacity by 2031.",
+    "importance": "Medium",
+    "impact_score": 52,
+    "time_horizon": "Long term",
+    "affected_sectors": [
+     "Critical minerals and mining",
+     "Ports and marine shipping",
+     "Rail and logistics",
+     "Steel and manufacturing",
+     "Agriculture and forestry"
+    ],
+    "affected_regions": [
+     "Canada",
+     "Ontario",
+     "Great Lakes",
+     "Europe"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "gc-roberts-bank-terminal-2-listed-as-a-project-of-national-inte",
+     "ecpress-mex-26-2595",
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis"
+    ],
+    "watch_next": "Construction timeline for the berths and rail transload yard, tenant and shipper commitments, and further Trade Diversification Corridors Fund awards.",
+    "confidence_score": 72,
+    "source_name": "Transport Canada",
+    "source_url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
+    "published_date": "2026-11-20",
+    "key_number": {
+     "value": "$125M",
+     "unit": "",
+     "label": "from the Trade Diversification Corridors Fund",
+     "kind": "money"
+    },
+    "primary_source": {
+     "name": "Transport Canada",
+     "url": "https://www.canada.ca/en/transport-canada/news/2026/11/the-government-of-canada-together-with-the-province-of-ontario-invests-in-strengthening-trade-capacity-and-supply-chain-resilience-through-the-port.html",
      "kind": "government or agency"
     },
     "reported_by": null
@@ -3864,7 +4254,7 @@
     "related_signals": [
      "6ace51427d6da06c8ebdbdd1",
      "fr-2026-22052",
-     "6ad66e84a07c63635f9885ed"
+     "gg-362871"
     ],
     "watch_next": "Public comments close Dec 18, 2026, then a final rule and Letter of Authorization from NMFS",
     "confidence_score": 67,
@@ -4115,7 +4505,7 @@
     "related_signals": [
      "govuk-more-than-1000-air-defence-missiles-for-ukraine-as-uk-delive",
      "govuk-ukraines-drone-pioneers-bring-battle-tested-tech-and-high-sk",
-     "govuk-defence-secretary-meets-president-zelensky-and-minister-khma"
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis"
     ],
     "watch_next": "Details of the aid package and any follow-on contracts from National Defence",
     "confidence_score": 67,
@@ -4206,8 +4596,8 @@
     "opportunity_level": "Medium",
     "related_signals": [
      "eia-68445",
-     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene",
-     "govuk-prime-minister-hails-major-investment-in-uk-renewables"
+     "doe-energy-secretary-prevents-shutdown-coal-fired-power-generati",
+     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene"
     ],
     "watch_next": "Whether Grid United satisfies DOE's conditions and the loan is funded",
     "confidence_score": 79,
@@ -4910,8 +5300,8 @@
     "opportunity_level": "Low",
     "related_signals": [
      "6ad66e84a07c63635f9885ed",
-     "fr-2026-23785",
-     "fr-2026-22861"
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
+     "fr-2026-23785"
     ],
     "watch_next": "Correction takes effect Nov 16, 2026; further FCC actions on submarine cable licensing",
     "confidence_score": 67,
@@ -5427,8 +5817,8 @@
     "opportunity_level": "Low",
     "related_signals": [
      "ecpress-statement-26-2563",
-     "ecpress-ip-26-2521",
-     "fr-2026-23196"
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
+     "ecpress-ip-26-2521"
     ],
     "watch_next": "The annex of the act on EUR-Lex for which persons and entities were added, amended or removed",
     "confidence_score": 79,
@@ -5601,8 +5991,8 @@
     "opportunity_level": "Low",
     "related_signals": [
      "doe-energy-department-announces-28-billion-loan-strengthen-grid",
-     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene",
-     "6ac8edbd6722b5b4db1fbb06"
+     "doe-energy-secretary-prevents-shutdown-coal-fired-power-generati",
+     "doe-energy-secretary-builds-progress-strengthen-puerto-ricos-ene"
     ],
     "watch_next": "Winter precipitation, Lake Powell elevation versus the 3,490-foot minimum power pool, and EIA's next Short-Term Energy Outlook",
     "confidence_score": 67,
@@ -5690,8 +6080,8 @@
     "opportunity_level": "Low",
     "related_signals": [
      "ecpress-statement-26-2563",
-     "fr-2026-22861",
-     "fr-C1-2026-22802"
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
+     "fr-2026-22861"
     ],
     "watch_next": "Further amendments, extensions or expiry of general licenses 55F and 115D on OFAC's site",
     "confidence_score": 67,
@@ -6897,9 +7287,9 @@
     "risk_level": "Medium",
     "opportunity_level": "Low",
     "related_signals": [
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
      "ecpress-statement-26-2563",
-     "ecpress-ip-26-2499",
-     "fr-2026-23785"
+     "ecpress-ip-26-2499"
     ],
     "watch_next": "Published regulations naming the 11 entities and any allied sanctions moves",
     "confidence_score": 67,
@@ -7415,9 +7805,9 @@
     "risk_level": "High",
     "opportunity_level": "Low",
     "related_signals": [
+     "gc-minister-anand-announces-new-sanctions-targeting-russias-mis",
      "fr-2026-22386",
-     "eu-32026r2490",
-     "ecpress-statement-26-2563"
+     "eu-32026r2490"
     ],
     "watch_next": "Matching G7 listings and the updated schedule of the Special Economic Measures (Russia) Regulations.",
     "confidence_score": 67,
@@ -7911,7 +8301,7 @@
     "related_signals": [
      "doe-energy-department-announces-28-billion-loan-strengthen-grid",
      "eia-68445",
-     "6ac8edbd6722b5b4db1fbb06"
+     "doe-energy-secretary-prevents-shutdown-coal-fired-power-generati"
     ],
     "watch_next": "Whether the Section 202(c) orders are extended again after 5 February 2027, and any new federal funding for grid work",
     "confidence_score": 67,
@@ -9821,9 +10211,9 @@
     "risk_level": "Low",
     "opportunity_level": "High",
     "related_signals": [
+     "doe-energy-secretary-prevents-shutdown-coal-fired-power-generati",
      "6ac8edbd6722b5b4db1fbb14",
-     "6ac8edbd6722b5b4db1fbb0c",
-     "gg-364174"
+     "6ac8edbd6722b5b4db1fbb0c"
     ],
     "watch_next": "Application deadline, selected projects and the next rounds of DOE's Grid Supply Chain Program",
     "confidence_score": 67,
@@ -13600,9 +13990,8 @@
     "title": "US export-control rules (BIS)",
     "value": "15",
     "unit": "final rules in 2026 so far",
-    "change": "16 in the last 12 months",
+    "change": "15 in the last 12 months",
     "series": [
-     1,
      2,
      1,
      0,
@@ -13613,7 +14002,8 @@
      5,
      1,
      0,
-     3
+     3,
+     0
     ],
     "seriesLabel": "Final rules per month, last 12 months",
     "weekly": [
@@ -13648,8 +14038,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      1,
      0,
      1,
@@ -13725,8 +14115,8 @@
      1
     ],
     "weeklyLabel": "Final rules per week, last 52 weeks",
-    "asOf": "2026-11-30",
-    "asOfLabel": "Nov 30, 2026",
+    "asOf": "2026-12-01",
+    "asOfLabel": "Dec 1, 2026",
     "source": "Federal Register API, Bureau of Industry and Security",
     "license": "Public domain (US government work)",
     "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
@@ -13862,9 +14252,8 @@
     "title": "US export-control rules (BIS)",
     "value": "15",
     "unit": "final rules in 2026 so far",
-    "change": "16 in the last 12 months",
+    "change": "15 in the last 12 months",
     "series": [
-     1,
      2,
      1,
      0,
@@ -13875,7 +14264,8 @@
      5,
      1,
      0,
-     3
+     3,
+     0
     ],
     "seriesLabel": "Final rules per month, last 12 months",
     "weekly": [
@@ -13910,8 +14300,8 @@
      0,
      0,
      0,
-     0,
      1,
+     0,
      1,
      0,
      1,
@@ -13987,8 +14377,8 @@
      1
     ],
     "weeklyLabel": "Final rules per week, last 52 weeks",
-    "asOf": "2026-11-30",
-    "asOfLabel": "Nov 30, 2026",
+    "asOf": "2026-12-01",
+    "asOfLabel": "Dec 1, 2026",
     "source": "Federal Register API, Bureau of Industry and Security",
     "license": "Public domain (US government work)",
     "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau"
@@ -17025,8 +17415,8 @@
     "opportunity_level": "High",
     "related_signals": [
      "6ac8edbd6722b5b4db1fbb12",
-     "gg-363481",
-     "fr-2026-23529"
+     "fr-2026-23529",
+     "cg-2026-10-17-reg1"
     ],
     "watch_next": "60% adoption by 2034 and 250,000 jobs by 2031 are government targets, not forecasts.",
     "confidence_score": 95,
@@ -19202,9 +19592,8 @@
    "title": "US export-control rules (BIS)",
    "value": "15",
    "unit": "final rules in 2026 so far",
-   "change": "16 in the last 12 months",
+   "change": "15 in the last 12 months",
    "series": [
-    1,
     2,
     1,
     0,
@@ -19215,11 +19604,12 @@
     5,
     1,
     0,
-    3
+    3,
+    0
    ],
    "seriesLabel": "Final rules per month, last 12 months",
-   "asOf": "2026-11-30",
-   "asOfLabel": "Nov 30, 2026",
+   "asOf": "2026-12-01",
+   "asOfLabel": "Dec 1, 2026",
    "source": "Federal Register API, Bureau of Industry and Security",
    "license": "Public domain (US government work)",
    "url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
@@ -19255,8 +19645,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     1,
     0,
     1,
@@ -19339,7 +19729,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T04:21:22+00:00",
+  "asOf": "2026-12-01T11:18:58+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -19357,7 +19747,7 @@
     },
     "90": {
      "cur": 28,
-     "prev": 3,
+     "prev": 2,
      "dir": "up",
      "reliable": false
     }
@@ -19377,7 +19767,7 @@
     },
     "90": {
      "cur": 9,
-     "prev": 2,
+     "prev": 1,
      "dir": "up",
      "reliable": false
     }
@@ -19437,7 +19827,7 @@
     },
     "90": {
      "cur": 27,
-     "prev": 0,
+     "prev": 1,
      "dir": "up",
      "reliable": false
     }
@@ -19464,19 +19854,19 @@
    },
    "energy-power": {
     "7": {
-     "cur": 2,
+     "cur": 4,
      "prev": 2,
-     "dir": "steady",
+     "dir": "up",
      "reliable": false
     },
     "30": {
-     "cur": 10,
+     "cur": 12,
      "prev": 9,
-     "dir": "steady",
+     "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 19,
+     "cur": 21,
      "prev": 0,
      "dir": "up",
      "reliable": false
@@ -19484,20 +19874,20 @@
    },
    "geo": {
     "7": {
-     "cur": 15,
-     "prev": 24,
+     "cur": 16,
+     "prev": 25,
      "dir": "down",
      "reliable": false
     },
     "30": {
-     "cur": 86,
+     "cur": 88,
      "prev": 36,
      "dir": "up",
      "reliable": false
     },
     "90": {
-     "cur": 122,
-     "prev": 2,
+     "cur": 124,
+     "prev": 3,
      "dir": "up",
      "reliable": false
     }
@@ -19584,9 +19974,9 @@
    },
    "trade-sanctions": {
     "7": {
-     "cur": 8,
-     "prev": 8,
-     "dir": "steady",
+     "cur": 7,
+     "prev": 9,
+     "dir": "down",
      "reliable": false
     },
     "30": {
@@ -19605,17 +19995,17 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T04:21:25+00:00",
+  "asOf": "2026-12-01T11:19:17+00:00",
   "counts": {
    "arctic": 18,
    "ai": 28,
    "minerals": 24,
-   "geo": 131,
+   "geo": 134,
    "ai-investment-infrastructure": 9,
-   "energy-power": 22,
-   "trade-sanctions": 47,
-   "strategic-supply-chains": 15,
-   "defense-technology": 29,
+   "energy-power": 23,
+   "trade-sanctions": 48,
+   "strategic-supply-chains": 16,
+   "defense-technology": 30,
    "semiconductors": 5,
    "economic-security": 3,
    "cyber-digital-sovereignty": 8,
