@@ -1,8 +1,93 @@
 {
  "version": 1,
  "publisher": "Voxarc Lab",
- "generated": "2026-12-01T23:23:04+00:00",
+ "generated": "2026-12-02T00:27:04+00:00",
  "items": [
+  {
+   "id": "govuk-british-ai-to-strengthen-defence-and-cut-government-costs",
+   "published": "2026-12-02T15:00:00Z",
+   "kicker": "AI Policy · UK Ministry of Defence",
+   "title": "British AI to strengthen defence and cut government costs",
+   "topics": [
+    "ai",
+    "geo"
+   ],
+   "primary": "ai",
+   "summary": "Minister for AI Kanishka Narayan has announced the first two winners of a scheme which backs British AI companies to develop cutting-edge technology",
+   "body": "Minister for AI Kanishka Narayan has announced the first two winners of a scheme which backs British AI companies to develop cutting-edge technology\n\nUK Ministry of Defence published this on Dec 2, 2026. The text above is the official lead or summary; the full document is on the source page.\n\nWhy it matters: This is an official publication from UK Ministry of Defence. Read the source for the measure, who it applies to and when it takes effect.",
+   "stat": null,
+   "keyPoints": [
+    "Official publication from UK Ministry of Defence",
+    "Published Dec 2, 2026"
+   ],
+   "sources": [
+    {
+     "publisher": "UK Ministry of Defence",
+     "date": "2026-12-02",
+     "title": "British AI to strengthen defence and cut government costs",
+     "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+     "kind": "official"
+    }
+   ],
+   "image": null,
+   "readMinutes": 1,
+   "origin": "UK Ministry of Defence",
+   "primarySource": {
+    "name": "UK Ministry of Defence",
+    "kind": "GOV.UK news or communication",
+    "terms": "Open Government Licence v3.0 (nationalarchives.gov.uk/doc/open-government-licence/version/3)"
+   },
+   "deadlines": [],
+   "titleMarkup": "British AI to strengthen defence and cut government costs",
+   "soWhat": {
+    "changed": "Minister for AI Kanishka Narayan has announced the first two winners of a scheme which backs British AI companies to develop cutting-edge technology",
+    "who": "AI developers, compute and cloud providers, and the firms that deploy their models",
+    "watch": "Follow-on measures or implementation details from UK Ministry of Defence"
+   },
+   "photo": {
+    "src": "img/photos/ai-chip.webp",
+    "credit": "Photo: Steve Jurvetson from Menlo Park, USA, CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Wafer_of_the_Latest_D-Wave_Quantum_Computers_(39188583425).jpg",
+    "key": "ai-chip"
+   },
+   "signal": {
+    "so_what": "Sovereign AI procurement for defence is moving from policy to funded awards, a model Canadian AI and defence firms can point to.",
+    "n_sources": 1,
+    "signal_title": "UK funds domestic AI firms for defence work",
+    "crux": "UK Minister for AI Kanishka Narayan named the first two winners of a scheme backing British AI companies to build technology for defence and lower government costs.",
+    "importance": "Medium",
+    "impact_score": 50,
+    "time_horizon": "Medium term",
+    "affected_sectors": [
+     "AI",
+     "Defence",
+     "Government"
+    ],
+    "affected_regions": [
+     "United Kingdom",
+     "Europe"
+    ],
+    "risk_level": "Low",
+    "opportunity_level": "Medium",
+    "related_signals": [
+     "govuk-uk-commandos-to-get-ai-enabled-edge-from-british-scale-up-ar",
+     "govuk-nuclear-regulatory-review-joint-ministerial-letter-to-indust",
+     "govuk-more-than-1000-air-defence-missiles-for-ukraine-as-uk-delive"
+    ],
+    "watch_next": "Further award rounds, funding size and which defence uses the winning firms target",
+    "confidence_score": 67,
+    "source_name": "UK Ministry of Defence",
+    "source_url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+    "published_date": "2026-12-02",
+    "key_number": null,
+    "primary_source": {
+     "name": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+     "kind": "government or agency"
+    },
+    "reported_by": null
+   }
+  },
   {
    "id": "eia-68545",
    "published": "2026-12-01T15:00:00Z",
@@ -2237,9 +2322,9 @@
     "risk_level": "Low",
     "opportunity_level": "Medium",
     "related_signals": [
+     "govuk-british-ai-to-strengthen-defence-and-cut-government-costs",
      "eu-32026d2508",
-     "fr-2026-21801",
-     "govuk-more-than-1000-air-defence-missiles-for-ukraine-as-uk-delive"
+     "fr-2026-21801"
     ],
     "watch_next": "Follow-up guidance from UK nuclear regulators and any timeline for implementing the review's changes.",
     "confidence_score": 67,
@@ -4859,8 +4944,8 @@
     "opportunity_level": "Low",
     "related_signals": [
      "eu-32026r2487",
-     "6ace51427d6da06c8ebdbde8",
-     "fr-2026-23529"
+     "govuk-british-ai-to-strengthen-defence-and-cut-government-costs",
+     "6ace51427d6da06c8ebdbde8"
     ],
     "watch_next": "Formal European Council conclusions or follow-up AI and Ukraine measures from the Commission and Council",
     "confidence_score": 67,
@@ -6860,9 +6945,9 @@
     "risk_level": "Low",
     "opportunity_level": "Medium",
     "related_signals": [
+     "govuk-british-ai-to-strengthen-defence-and-cut-government-costs",
      "govuk-uk-growth-and-security-boosted-as-royal-navy-agrees-export-d",
-     "6ad91237fa09b1e62e3c12ab",
-     "govuk-more-than-1000-air-defence-missiles-for-ukraine-as-uk-delive"
+     "6ad91237fa09b1e62e3c12ab"
     ],
     "watch_next": "Deployment of Cobalt to UK Commando Force, joint testing with Norwegian units, and the Oslo office build-out",
     "confidence_score": 67,
@@ -7296,8 +7381,8 @@
     "opportunity_level": "Medium",
     "related_signals": [
      "ecpress-ac-26-2477",
-     "6ace51427d6da06c8ebdbde8",
-     "ecpress-ip-26-2617"
+     "govuk-british-ai-to-strengthen-defence-and-cut-government-costs",
+     "6ace51427d6da06c8ebdbde8"
     ],
     "watch_next": "The application date in the act's final article on EUR-Lex and which AI Act obligations the rules cover",
     "confidence_score": 67,
@@ -19905,7 +19990,7 @@
   }
  ],
  "signalTrends": {
-  "asOf": "2026-12-01T23:22:57+00:00",
+  "asOf": "2026-12-02T00:26:51+00:00",
   "basis": "story count in the bundled feed, window vs prior window",
   "topics": {
    "ai": {
@@ -20171,12 +20256,12 @@
   }
  },
  "topicCoverage": {
-  "asOf": "2026-12-01T23:23:04+00:00",
+  "asOf": "2026-12-02T00:27:04+00:00",
   "counts": {
    "arctic": 18,
-   "ai": 28,
+   "ai": 29,
    "minerals": 25,
-   "geo": 136,
+   "geo": 137,
    "ai-investment-infrastructure": 9,
    "energy-power": 24,
    "trade-sanctions": 48,
